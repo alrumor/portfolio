@@ -1,0 +1,2385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Investigación · Turismo de algoritmos</title>
+  <meta name="description" content="TFG completo: Turismo de algoritmos: el impacto de Google en la ciudad de Sevilla, de Alejandro Ruiz Mora.">
+  <meta name="theme-color" content="#eef1f3">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <noscript><style>[data-reveal] { opacity: 1; transform: none; }</style></noscript>
+</head>
+<body class="page-research">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="reading-progress" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <span id="progressBar"></span>
+  </div>
+
+  <header class="topbar research-topbar">
+    <a class="back-link" href="index.html">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M19 12H5M11 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="btn-label">Volver al proyecto</span>
+    </a>
+
+    <div class="research-actions">
+      <a class="btn btn-ghost btn-small" href="app.html">App web</a>
+      <a class="btn btn-primary btn-small" href="../../assets/docs/RUIZ_MORA_A-3-55.pdf" target="_blank" rel="noopener noreferrer">
+        PDF <span class="btn-label">completo</span> ↗
+      </a>
+    </div>
+  </header>
+
+  <main class="research-layout" id="main">
+    <aside class="research-sidebar">
+      <div class="sidebar-inner">
+        <div class="sidebar-head">
+          <button class="sidebar-toggle" type="button" aria-expanded="true" aria-controls="tocPanel">
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="sidebar-toggle-text">Ocultar índice</span>
+          </button>
+        </div>
+
+        <div class="sidebar-panel" id="tocPanel">
+          <p class="eyebrow">TFG · 2025–2026</p>
+          <p class="sidebar-title">Turismo de algoritmos</p>
+          <p class="sidebar-note">Alejandro Ruiz Mora<br>Universidad de Sevilla</p>
+
+          <nav aria-label="Índice del TFG">
+            <ul class="toc">
+              <li><a href="#resumen">Resumen</a></li>
+              <li><a href="#capitulo-1">1. Introducción</a></li>
+              <li class="toc-sub"><a href="#justificacion-del-tema">1.1 Justificación del tema</a></li>
+              <li class="toc-sub"><a href="#planteamiento-del-problema">1.2 Planteamiento del problema</a></li>
+              <li class="toc-sub"><a href="#objetivos">1.3 Objetivos</a></li>
+              <li class="toc-sub"><a href="#ambito-de-estudio">1.4 Ámbito de estudio</a></li>
+              <li><a href="#capitulo-2">2. Marco teórico</a></li>
+              <li class="toc-sub"><a href="#espacio-turistico-hibrido">2.1 Espacio turístico híbrido</a></li>
+              <li class="toc-sub"><a href="#gobernanza-algoritmica">2.2 Gobernanza algorítmica</a></li>
+              <li class="toc-sub"><a href="#objetividad">2.3 Objetividad</a></li>
+              <li class="toc-sub"><a href="#burbujas-turisticas">2.4 Burbujas turísticas</a></li>
+              <li><a href="#capitulo-3">3. Metodología</a></li>
+              <li class="toc-sub"><a href="#diseno-de-la-investigacion">3.1 Diseño de la investigación</a></li>
+              <li class="toc-sub"><a href="#la-muestra">3.2 La muestra</a></li>
+              <li class="toc-sub"><a href="#red-de-control-espacial">3.3 Red de control espacial</a></li>
+              <li class="toc-sub"><a href="#extraccion-de-datos">3.4 Extracción de datos</a></li>
+              <li class="toc-sub"><a href="#variables-de-estudio">3.5 Variables de estudio</a></li>
+              <li class="toc-sub"><a href="#herramientas-para-el-analisis">3.6 Herramientas para el análisis</a></li>
+              <li><a href="#capitulo-4">4. Dispersión entre plataformas</a></li>
+              <li class="toc-sub"><a href="#analisis-de-desviaciones">4.1 Análisis de desviaciones</a></li>
+              <li class="toc-sub"><a href="#dominancia-entre-plataformas">4.2 Dominancia entre plataformas</a></li>
+              <li class="toc-sub"><a href="#plataformas-ewom-lbs">4.3 Plataformas eWOM y LBS</a></li>
+              <li><a href="#capitulo-5">5. Reputación digital y territorio</a></li>
+              <li class="toc-sub"><a href="#masa-critica-digital">5.1 Masa crítica digital</a></li>
+              <li class="toc-sub"><a href="#calificacion-reputacional">5.2 Calificación reputacional</a></li>
+              <li class="toc-sub"><a href="#capital-reputacional">5.3 Capital reputacional</a></li>
+              <li class="toc-sub"><a href="#huella-territorial">5.4 Huella territorial</a></li>
+              <li class="toc-sub"><a href="#reputacion-y-proximidad">5.5 Reputación y proximidad</a></li>
+              <li><a href="#capitulo-6">6. Presencia y visibilidad algorítmica</a></li>
+              <li class="toc-sub"><a href="#patrones-de-busqueda">6.1 Patrones de búsqueda</a></li>
+              <li class="toc-sub"><a href="#desigualdad-sectorial">6.2 Desigualdad sectorial</a></li>
+              <li class="toc-sub"><a href="#visibilidad-y-proximidad">6.3 Visibilidad y proximidad</a></li>
+              <li class="toc-sub"><a href="#cartografia-segun-visibilidad">6.4 Cartografía según visibilidad</a></li>
+              <li><a href="#capitulo-7">7. Gobernanza digital</a></li>
+              <li class="toc-sub"><a href="#realidad-fisica-representacion-digital">7.1 Realidad física y representación digital</a></li>
+              <li class="toc-sub"><a href="#embudo-algoritmico">7.2 Embudo algorítmico</a></li>
+              <li class="toc-sub"><a href="#distorsion-del-destino">7.3 Distorsión del destino</a></li>
+              <li><a href="#capitulo-8">8. Conclusiones</a></li>
+              <li class="toc-sub"><a href="#impactos-espaciales">8.1 Impactos espaciales</a></li>
+              <li class="toc-sub"><a href="#impactos-economicos">8.2 Impactos económicos</a></li>
+              <li class="toc-sub"><a href="#impactos-sociales">8.3 Impactos sociales</a></li>
+              <li class="toc-sub"><a href="#reto-destinos-inteligentes">8.4 El reto para los DTI</a></li>
+              <li><a href="#bibliografia">Bibliografía</a></li>
+              <li><a href="#anexos">Anexos</a></li>
+            </ul>
+          </nav>
+
+          <a class="btn btn-primary btn-small sidebar-download" href="../../assets/docs/RUIZ_MORA_A-3-55.pdf" target="_blank" rel="noopener noreferrer">
+            Descargar PDF ↗
+          </a>
+        </div>
+
+        <span class="sidebar-rail-label" aria-hidden="true">Índice</span>
+      </div>
+    </aside>
+
+    <article class="research-article">
+      <details class="mobile-toc">
+        <summary>Índice del TFG</summary>
+        <ul class="toc">
+          <li><a href="#resumen">Resumen</a></li>
+          <li><a href="#capitulo-1">1. Introducción</a></li>
+          <li><a href="#capitulo-2">2. Marco teórico</a></li>
+          <li><a href="#capitulo-3">3. Metodología</a></li>
+          <li><a href="#capitulo-4">4. Dispersión entre plataformas</a></li>
+          <li><a href="#capitulo-5">5. Reputación digital y territorio</a></li>
+          <li><a href="#capitulo-6">6. Presencia y visibilidad algorítmica</a></li>
+          <li><a href="#capitulo-7">7. Gobernanza digital</a></li>
+          <li><a href="#capitulo-8">8. Conclusiones</a></li>
+          <li><a href="#bibliografia">Bibliografía</a></li>
+          <li><a href="#anexos">Anexos</a></li>
+        </ul>
+      </details>
+
+      <header class="research-hero">
+        <p class="eyebrow eyebrow-light">Trabajo Fin de Grado · Grado en Turismo</p>
+        <h1>Turismo de algoritmos:<br>el impacto de Google<br>en la ciudad de Sevilla</h1>
+        <p class="hero-subtitle">
+          Investigación empírica sobre la configuración algorítmica del espacio
+          turístico urbano de Sevilla. <br>Facultad de Turismo y Finanzas ·
+          Universidad de Sevilla.
+        </p>
+        <div class="research-byline">
+          <span><strong>Autor</strong> Alejandro Ruiz Mora</span>
+          <span><strong>Tutora</strong> Dª. Ana María Domínguez Quintero</span>
+          <span><strong>Curso</strong> 2025–2026</span>
+          <span><strong>Área</strong> Métodos Cuantitativos para la Economía y Empresa</span>
+        </div>
+      </header>
+
+      <div class="research-toolbar">
+        <span><span data-reading-time>— min de lectura</span> · TFG completo</span>
+        <div class="toolbar-actions">
+          <a class="btn btn-ghost btn-small" href="app.html">Abrir app web</a>
+          <a class="btn btn-ghost btn-small" href="../../assets/docs/RUIZ_MORA_A-3-55.pdf" target="_blank" rel="noopener noreferrer">Descargar PDF ↗</a>
+        </div>
+      </div>
+
+      <section class="chapter" id="resumen">
+        <p class="chapter-kicker">Resumen</p>
+        <h2>Resumen</h2>
+        <p class="lead">
+          Esta investigación analiza empíricamente el impacto del algoritmo de Google Maps en
+          la configuración del espacio turístico de la ciudad de Sevilla. Ante la creciente
+          dependencia tecnológica del turista, se cuestiona la supuesta neutralidad de estos
+          sistemas de recomendación basados en la localización a través de una metodología
+          cuantitativa. Para ello, se establecen diferentes variables de estudio que posteriormente
+          son cruzadas con el fin de hallar patrones de comportamiento en la actividad del
+          algoritmo de Google. Por último, se analizan los resultados para valorar los impactos
+          espaciales, económicos y sociales de la plataforma en la ciudad de Sevilla.
+        </p>
+
+        <div class="tags" aria-label="Palabras clave">
+          <span>Turismo de algoritmos</span>
+          <span>Google Maps</span>
+          <span>Gobernanza digital</span>
+          <span>Visibilidad turística</span>
+          <span>Destinos Inteligentes</span>
+        </div>
+
+        <details class="index-block">
+          <summary>Índice de figuras y tablas</summary>
+          <div class="index-columns">
+            <div>
+              <h4>Figuras</h4>
+              <ol>
+                <li><a href="#fig-3-1">Figura 3.1 · Muestreo espacial estratificado</a></li>
+                <li><a href="#fig-4-1">Figura 4.1 · Columnas agrupadas V6a, V6b y V6c</a></li>
+                <li><a href="#fig-4-2">Figura 4.2 · Barras apiladas V10</a></li>
+                <li><a href="#fig-5-1">Figura 5.1 · Barras según V1</a></li>
+                <li><a href="#fig-5-2">Figura 5.2 · Violín según V2</a></li>
+                <li><a href="#fig-5-3">Figura 5.3 · Dispersión V1, V2 y V8</a></li>
+                <li><a href="#fig-5-4">Figura 5.4 · Mapa de calor de la muestra</a></li>
+                <li><a href="#fig-5-5">Figura 5.5 · Diagrama multivariante V1, V5 y V8</a></li>
+                <li><a href="#fig-6-1">Figura 6.1 · Diagrama de Sankey</a></li>
+                <li><a href="#fig-6-2">Figura 6.2 · Barras por tipo de aparición</a></li>
+                <li><a href="#fig-6-3">Figura 6.3 · Dispersión V4 y V5</a></li>
+                <li><a href="#fig-6-4">Figura 6.4 · Cartografía según V4</a></li>
+                <li><a href="#fig-7-1">Figura 7.1 · Superposición de densidad y visibilidad</a></li>
+                <li><a href="#fig-7-2">Figura 7.2 · Dispersión granular V3 y V11</a></li>
+              </ol>
+            </div>
+            <div>
+              <h4>Tablas y variables</h4>
+              <ol>
+                <li><a href="#tabla-3-1">Tabla 3.1 · Desglose de la muestra</a></li>
+                <li><a href="#tabla-3-2">Tabla 3.2 · Datos recogidos en la muestra</a></li>
+                <li><a href="#tabla-3-3">Tabla 3.3 · Patrones de búsqueda</a></li>
+                <li><a href="#v1">Tabla 3.4 · V1. Volumen de evaluación reputacional</a></li>
+                <li><a href="#v2">Tabla 3.5 · V2. Calificación reputacional</a></li>
+                <li><a href="#v3">Tabla 3.6 · V3. Posición en ranking</a></li>
+                <li><a href="#v4">Tabla 3.7 · V4. Grado de presencia algorítmica</a></li>
+                <li><a href="#v5">Tabla 3.8 · V5. Proximidad al Punto 0</a></li>
+                <li><a href="#v6">Tabla 3.9 · V6. Grado de desviación reputacional</a></li>
+                <li><a href="#v7">Tabla 3.10 · V7. Atención turística digital por ubicación</a></li>
+                <li><a href="#v8">Tabla 3.11 · V8. Capital reputacional digital</a></li>
+                <li><a href="#v9">Tabla 3.12 · V9. Visibilidad espacial algorítmica</a></li>
+                <li><a href="#v10">Tabla 3.13 · V10. Volumen según plataformas</a></li>
+                <li><a href="#v11">Tabla 3.14 · V11. Presión turística digital</a></li>
+              </ol>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section class="chapter" id="capitulo-1">
+        <p class="chapter-kicker">Capítulo 01</p>
+        <h2>Introducción</h2>
+
+        <h3 id="justificacion-del-tema">1.1 Justificación del tema</h3>
+        <p>
+          En la última década la transformación digital ha redefinido por completo el paradigma
+          del sector turístico, que ha pasado de ser un modelo basado en la planificación estática
+          hacia una dinámica de hiperconectividad en los destinos (Buhalis y Amaranggana,
+          2015). En esta nueva realidad, las decisiones de consumo in situ, como la elección de
+          un establecimiento de restauración, son condicionadas por el uso de dispositivos
+          móviles y su acceso a plataformas como Google Maps o TripAdvisor.
+        </p>
+        <p>
+          Como consecuencia directa, este tipo de plataformas han transformado su rol
+          fundacional, de manera que han pasado de ser repositorios de información a operar
+          como prescriptores digitales. Hoy en día podríamos definirlas como infraestructuras de
+          intermediación activa impulsadas por el fenómeno del eWOM (Electronic Word of Mouth)
+          y sostenidas por sistemas de recomendación complejos (Gretzel et al., 2008). Son
+          algoritmos que trabajan la información filtrándola, ordenándola y jerarquizándola,
+          atendiendo en primera instancia a las opiniones de aquellos que ya han consumido esos
+          recursos.
+        </p>
+        <p>
+          Bajo este contexto, y tomando como base teórica el concepto de gobernanza algorítmica
+          de Gillespie (2014), el cual advierte que los algoritmos han dejado de ser herramientas
+          de búsqueda neutrales para convertirse en mecanismos que ejercen poder; y la teoría
+          del urbanismo de plataformas descrita por Barns (2020), que demuestra cómo la
+          intermediación digital acaba alterando el espacio físico real de las ciudades, en esta
+          investigación se conceptualiza el término “turismo de algoritmos”, definido como aquel
+          fenómeno que posiciona a la interfaz digital como prescriptor turístico principal, de modo
+          que la visibilidad de los recursos turísticos, de cualquier índole, queda supeditada a
+          técnicas SEO, geolocalización o incluso intereses de retención de tráfico por parte de la
+          propia plataforma (como la publicidad pagada).
+        </p>
+        <p>
+          Esta mediación algorítmica, estudiada bajo una perspectiva estadística, da a conocer
+          su impacto real en destinos urbanos. En este caso, la ciudad de Sevilla resulta ser un
+          caso de estudio idóneo, ya que en zonas como el casco histórico donde la legibilidad
+          urbana resulta limitada para turistas internacionales, la dependencia tecnológica para la
+          orientación espacial es de vital importancia. Además, es un destino turístico con fuerte
+          concentración de flujos en nodos patrimoniales definidos, por lo que el papel de los
+          algoritmos pasa de ser un complemento para convertirse en los principales gestores de
+          la carga turística de la ciudad (Ivars-Baidal et al., 2019). Cuantificar estadísticamente el
+          impacto de estas plataformas sobre el sector turístico es por tanto un requisito para
+          comprender su comportamiento y poder plantear modelos viables de gobernanza digital
+          en los destinos turísticos de tipología urbana.
+        </p>
+
+        <h3 id="planteamiento-del-problema">1.2 Planteamiento del problema</h3>
+        <p>
+          Según datos consolidados en el informe de tendencias de viaje de la plataforma Booking
+          <em>Embrace the future: We reveal our travel predictions for 2024</em>, la gran mayoría de los
+          turistas a nivel global han integrado el uso de dispositivos móviles y plataformas digitales
+          como herramientas de soporte para la resolución de necesidades inmediatas y la toma
+          de decisiones in situ. Otros estudios como los del análisis del entorno macroeconómico
+          turístico elaborado por CaixaBank Research (2025) <em>El sector turístico español: sin
+          signos de agotamiento cíclico</em> evidencian que la interacción digital en destino ha
+          desplazado a los canales físicos de información, dejando al turista analógico como una
+          minoría frente al turista digital.
+        </p>
+        <p>
+          Ante esta dependencia tecnológica mayoritaria, el principal problema de estudio radica
+          en la asimetría de la información que se muestra y en la percepción de falsa objetividad
+          que ofrecen los sistemas de recomendación. El turista digital asume que la información
+          que se le muestra es neutral, exhaustiva y meritocrática de la oferta del destino
+          (Gillespie, 2014), pero en la práctica se trata de un entorno fuertemente condicionado
+          por sesgos algorítmicos.
+        </p>
+        <p>
+          Surge entonces la necesidad de estudiar las posibles discrepancias entre calidad
+          consolidada de los recursos y su representación espacial en motores de búsqueda como
+          Google. Según Sadowski (2020), los algoritmos cartográficos no son espejos neutrales
+          del territorio, sino que gran parte de ellos operan bajo criterios de optimización (SEO) y
+          proximidad espacial. Existe pues un riesgo teórico de generar barreras de invisibilidad
+          que penalicen la oferta de calidad real al no estar optimizada digitalmente, de manera
+          que podría ser sustituida por recursos con alta actividad de posicionamiento sea cual
+          fuere su calidad real.
+        </p>
+        <p>
+          Por otro lado, recientes estudios sobre plataformas de eWOM han detectado una
+          tendencia hacia la “inflación de valoraciones” (Gössling, 2021; Filieri et al., 2021). Si esta
+          homogeneización al alza se da en los recursos turísticos de la ciudad de Sevilla, se
+          podría estar generando un escenario donde la calificación (por puntuación de reseñas)
+          pierde por completo su utilidad. Esto daría lugar a consecuencias directas para el
+          usuario, como no poder identificar la calidad real por la saturación de notas altas, que
+          finalmente acabaría delegando su itinerario al diseño de la interfaz, adoptando así un
+          comportamiento totalmente guiado por conveniencia algorítmica.
+        </p>
+        <p>
+          Finalmente, la falta de control sobre la información que exponen las plataformas digitales
+          representa un reto que no ha sido resuelto para la gobernanza de los Destinos Turísticos
+          Inteligentes (DTI). Si son los agentes tecnológicos externos los que dirigen los flujos
+          turísticos (y además de manera opaca), los destinos urbanos se exponen a fenómenos
+          de saturación concentrada o “gentrificación algorítmica” (van der Graaf, 2022).
+        </p>
+        <p>
+          El problema fundamental que aborda esta investigación reside en la actual complejidad
+          metodológica para medir el impacto real que plataformas como Google Maps o
+          TripAdvisor ejercen sobre el sector turístico de los destinos urbanos. Tomando como
+          punto de partida que la gran mayoría de turistas son digitales, las consecuencias de la
+          dependencia algorítmica son directas sobre cuestiones monetarias y sociales, de
+          manera que un gran porcentaje de la economía del sector se ve influenciada por estas
+          plataformas procedentes del sector privado. A su vez, representa una vulnerabilidad
+          transversal, ya que a nivel institucional impide al sector público evaluar el origen real de
+          la saturación y poder gestionarla, mientras que a nivel microeconómico condiciona de
+          forma directa la supervivencia del pequeño y mediano comercio. Resulta por tanto
+          necesario desarrollar un marco cuantitativo que sea capaz de medir empíricamente
+          cómo las variables de la interfaz digital influyen sobre la economía resultante de la
+          actividad turística del destino.
+        </p>
+
+        <h3 id="objetivos">1.3 Objetivos</h3>
+        <h4>1.3.1 Objetivo general</h4>
+        <p>
+          Desarrollar un marco cuantitativo capaz de medir empíricamente el impacto de Google
+          Maps sobre la configuración del espacio turístico urbano de la ciudad de Sevilla.
+        </p>
+        <h4>1.3.2 Objetivos específicos</h4>
+        <p>
+          Elaborar y analizar variables que midan para los recursos turísticos de Sevilla su grado
+          de: capital reputacional digital, desviación reputacional entre plataformas, volumen de
+          evaluación reputacional según plataformas, presencia algorítmica, atención turística
+          digital por ubicación, visibilidad espacial algorítmica y presión turística digital.
+        </p>
+
+        <h3 id="ambito-de-estudio">1.4 Ámbito de estudio</h3>
+        <p>
+          El marco geográfico de esta investigación abarca el término urbano de Sevilla.
+        </p>
+      </section>
+
+      <section class="chapter" id="capitulo-2">
+        <p class="chapter-kicker">Capítulo 02</p>
+        <h2>Marco teórico</h2>
+
+        <h3 id="espacio-turistico-hibrido">2.1 Espacio turístico híbrido</h3>
+        <p>
+          Durante los últimos años, las Tecnologías de la Información y la Comunicación han
+          dejado de ser herramientas de apoyo para el turista para convertirse en factores que
+          alteran el orden de los propios destinos turísticos urbanos. Esto se debe a un proceso
+          de dataficación intensiva (Van Dijck, 2014) donde cada interacción es cuantificada y
+          transformada en datos digitales útiles para los algoritmos de recomendación.
+        </p>
+        <p>
+          Este fenómeno ha provocado el fin de la dualidad tradicional entre espacio físico y
+          virtual. Para entenderlo, autores como Kitchin y Dodge (2011) hablan del concepto de
+          <em>Code/Space</em> para definir espacios donde la suma del territorio físico y el entorno virtual
+          es tan profunda que no puede entenderse el uno sin el otro; es decir, sin el entorno
+          virtual el territorio físico pierde su función prevista. Por tanto, en el entorno turístico
+          urbano, los recursos a consumir dependerán de su existencia digital para ser
+          demandados por el turista contemporáneo. Esta fusión se denomina como “espacio
+          híbrido” (de Souza e Silva, 2006).
+        </p>
+        <p>
+          Debemos entender entonces el espacio turístico urbano como un conjunto de dos
+          niveles interdependientes, el nivel físico compuesto por el tejido urbano y sus recursos
+          turísticos, y el nivel digital formado por reseñas, resultados de búsqueda y publicidad.
+          Como consecuencia, la jerarquía espacial de los destinos urbanos se transforma.
+          Tradicionalmente uno de los factores principales para construir ventajas competitivas de
+          comercios o atractivos turísticos dependía de su localización, cuanta más cercanía
+          tuviera a nodos físicos de gran actividad (ej. Giralda de Sevilla) más afluencia de
+          personas obtendría, sin embargo, bajo la idea de los espacios híbridos, este factor
+          pierde protagonismo para cedérselo a la presencia algorítmica. Zook y Graham (2007)
+          definen el concepto de <em>DigiPlace</em> como el fenómeno por el que motores de búsqueda
+          basados en localización adoptan el rol de organizadores del espacio, de manera que un
+          establecimiento que se sitúe fuera de los nodos de gran actividad puede obtener
+          ventajas competitivas a partir del posicionamiento digital que el algoritmo decida.
+        </p>
+        <p>
+          Por tanto, el espacio turístico urbano ha dejado de ser estático para convertirse en una
+          realidad dinámica donde factores como la visibilidad, los flujos turísticos o el consumo
+          (influenciado por la publicidad) han dejado de ser decididos exclusivamente por el
+          planeamiento urbanístico. Ahora son las plataformas digitales y sus algoritmos los que,
+          en gran medida, reparten el flujo de turistas por la ciudad y, en consecuencia, los que
+          deciden dónde dirigir la atención y dónde no hacerlo.
+        </p>
+
+        <h3 id="gobernanza-algoritmica">2.2 Gobernanza algorítmica</h3>
+        <p>
+          Bajo el contexto del nivel digital de los espacios híbridos encontramos el concepto de
+          “capitalismo de plataformas” (Srnicek, 2017), que explica cómo las grandes empresas
+          tecnológicas se han convertido en el motor económico dominante al ser las principales
+          intermediarias digitales, derivando de la extracción, el control y el análisis de datos
+          consecuencias como alteraciones en el capitalismo moderno.
+        </p>
+        <p>
+          Llegamos así al fenómeno que Gillespie (2014) define como gobernanza algorítmica:
+          son los algoritmos los que estructuran nuestra vida digital a través de falsas promesas
+          de objetividad (ya que son los propios usuarios los que opinan) convirtiéndose en
+          herramientas técnicas que ejercen una forma de poder social y político al seleccionar,
+          jerarquizar y dar forma a la información que consumimos y compartimos.
+        </p>
+        <p>
+          Para el sector turístico, estas empresas han adoptado el rol de <em>gatekeepers</em> (Van Dijck,
+          Poell y de Waal, 2018) a través de sus plataformas, desde las que deciden qué
+          información mostrar y cuál invisibilizar.
+        </p>
+        <p>
+          Por otro lado, es importante identificar el rol funcional principal de las distintas
+          plataformas que existen en el nivel digital, ya que no todos los intermediarios digitales
+          organizan el espacio de la misma manera. Podemos diferenciar entre plataformas de
+          evaluación reputacional (Filieri y McLeay, 2014) basadas en el eWOM (Electronic Word
+          of Mouth) y plataformas de contraste espacial inmediato (Frith, 2015), cuya función
+          principal reside en la navegación y en servicios basados en la localización LBS
+          (Location-Based Services).
+        </p>
+        <p>
+          Las herramientas de evaluación reputacional, como TripAdvisor, se basan en una lógica
+          de destino y calidad. El usuario accede a ellas con la intención de planificar su viaje
+          obteniendo listados de ranking específicos (ej. “Los mejores hoteles de Sevilla”), o para
+          valorar si los recursos turísticos son lo suficientemente interesantes para realizar el viaje.
+          Son algoritmos que priorizan factores como el número de reseñas, su respectiva
+          puntuación y comentarios procesados a través de técnicas como el análisis de
+          sentimientos para establecer jerarquías, por lo que funcionan como puntos de
+          información de calidad.
+        </p>
+        <p>
+          En cuanto a los LBS (Location-Based Services), se centran en ofrecer servicios basados
+          en la localización, siendo la más usada Google Maps. Estas plataformas suelen integrar
+          sistemas de evaluación reputacional como las anteriores, pero su función principal es la
+          de ser la infraestructura cartográfica en los entornos digitales (además, en el caso de
+          Google Maps, es la herramienta por defecto en la mayoría de los dispositivos móviles),
+          de manera que su motivo principal es la proximidad. La capacidad de cruzar la ubicación
+          exacta del usuario con la oferta que tiene a su alrededor convierte a este tipo de
+          plataformas en la tipología de agentes de gobernanza espacial y algorítmica más
+          influyentes para los destinos.
+        </p>
+        <p>
+          La gobernanza algorítmica, presidida por el sector privado, es un problema real para la
+          planificación y ordenación turística que elabora el sector público, ya que las estrategias
+          orientadas a la sostenibilidad, la dispersión de la oferta turística (evitando congestión) o
+          la distribución justa de los beneficios derivados de la actividad quedan opacadas por
+          aquello que el algoritmo y sus dueños impongan, movidos por intereses comerciales
+          privados. Este fenómeno lo define Barns (2020) como urbanismo de plataformas,
+          demostrando una pérdida de soberanía por parte del gobierno local donde los algoritmos
+          basados en el análisis de datos son los gestores del territorio a través de intermediarios
+          tecnológicos privados.
+        </p>
+
+        <h3 id="objetividad">2.3 Objetividad</h3>
+        <p>
+          Al analizar los criterios internos que utilizan los algoritmos LBS (Location-Based
+          Services) para determinar la visibilidad de los diferentes recursos turísticos surge uno
+          de los pilares que Gillespie define como fundamento de la gobernanza algorítmica, la
+          “falsa promesa de objetividad”. Para la experiencia del usuario estos sistemas de
+          recomendación actúan bajo una supuesta neutralidad. La opinión es cuantificada y
+          cualificada a través de reseñas que poseen un alto grado de soberanía local, por lo que
+          se espera que esta información sea mostrada como un reflejo pasivo de la ciudad.
+        </p>
+        <p>
+          Por el contrario, el proceso que usa este tipo de algoritmos es opuesto a la creencia
+          popular, rompiendo con la neutralidad. Según Pasquale (2015), este tipo de servicios
+          funcionan como cajas negras, sometiendo así la información que reciben a sesgos de
+          programación (opacos) y a procesos de filtrado secuenciales para luego ofrecer
+          resultados. Las tres variables estructurales que estos algoritmos usan para ejecutar su
+          toma de decisiones son: la relevancia, la distancia y la prominencia digital.
+        </p>
+        <p>
+          Es en áreas urbanas densas donde el funcionamiento de estos servicios se hace más
+          evidente ya que se enfrentan a una saturación de opciones dentro de un mismo radio
+          de búsqueda. La solución que aplican es la de cruzar la distancia física entre el recurso
+          y el punto de origen de la consulta con la relevancia y prominencia digital acumulada, y
+          es esto lo que da lugar a un escenario de desigualdad que se entiende como el Efecto
+          Mateo (Merton, 1968). Se trata de un principio que tiene un origen bíblico: “Porque a
+          cualquiera que tiene, se le dará, y tendrá más; pero al que no tiene, aun lo que tiene le
+          será quitado” (Mateo 13:12) y que Shelley (1840) traduce como “el rico se hace más rico
+          y el pobre se hace más pobre”, poniendo de manifiesto que las ventajas iniciales tienden
+          a acumularse de forma exponencial con el paso del tiempo.
+        </p>
+        <p>
+          Aplicado este fenómeno al nivel digital del sector turístico, es el causante de provocar
+          ciclos de retroalimentación por los que cualquier recurso que construya alguna ventaja
+          competitiva inicial (como antigüedad o localización) obtendrá mejores resultados de
+          posicionamiento del algoritmo, transformando esa aparición recurrente en un mayor flujo
+          turístico que implicará una mayor probabilidad de recibir nuevas reseñas, búsquedas y
+          clics. Esta dinámica resulta en un refuerzo del posicionamiento digital y prioridad para
+          el algoritmo, dando lugar a crecimientos exponenciales.
+        </p>
+        <p>
+          Por otro lado, es un fenómeno que invisibiliza recursos nuevos o que se sitúan en zonas
+          con baja actividad turística como los barrios periféricos. Aunque dispongan de una
+          buena cantidad de reseñas con buena calificación, la realidad de su ausencia de tráfico
+          turístico diario se traduce a largo plazo en un crecimiento lento de su reputación digital,
+          implicando así posiciones inferiores en los motores de búsqueda y de nuevo un bucle
+          que los penaliza.
+        </p>
+        <p>
+          Podemos afirmar entonces que los algoritmos de servicios basados en la localización
+          como Google Maps no funcionan como sistemas de descubrimiento planos, sino como
+          mecanismos que consolidan jerarquías claras, premiando la masificación y castigando
+          la novedad o la periferia. Esta retroalimentación entre los datos digitales y los flujos
+          turísticos es el motor principal para la configuración turística de los espacios urbanos
+          híbridos en el nivel digital.
+        </p>
+
+        <h3 id="burbujas-turisticas">2.4 Burbujas turísticas</h3>
+        <p>
+          Las llamadas burbujas turísticas son definidas como “espacios físicos y creados
+          artificialmente, separados del paisaje urbano circundante, donde se concentra la
+          actividad recreativa y de consumo, manteniendo a los turistas aislados de la realidad de
+          las comunidades locales” (Judd, 1999). Bajo el contexto de esta investigación, es posible
+          afirmar que el turista digital queda dentro del circuito de visibilidad que los LBS
+          (Location-Based Services) elaboran, cubriendo de esta manera las necesidades más
+          inmediatas dentro de un rango de proximidad reducido y provocando flujos turísticos
+          circulares y masificados.
+        </p>
+        <p>
+          Las consecuencias de esta retención algorítmica son directas sobre la capacidad de
+          carga del destino dando lugar a fenómenos como el overtourism, decantando la balanza
+          hacia impactos sociales, económicos y medioambientales negativos sobre los positivos.
+          A su vez, las áreas que se localizan fuera de los nodos de gran actividad turística sufren
+          un proceso de invisibilización digital, haciendo realidad la teoría del urbanismo
+          fragmentado: es el proceso por el cual las infraestructuras contemporáneas, físicas y
+          digitales, se reconfiguran para conectar de forma selectiva enclaves globales de élite,
+          provocando la desarticulación y segregación socio-espacial de los territorios menos
+          favorecidos del tejido urbano (Graham y Marvin, 2001).
+        </p>
+        <p>
+          Son consecuencias difícilmente subsanables por políticas públicas de planificación, por
+          lo que se convierten en un problema donde los actores implicados en la gestión del
+          destino (como las administraciones locales y los residentes) pierden su poder de
+          configuración territorial y aparecen escenarios sin control con alta probabilidad de
+          creación de burbujas turísticas.
+        </p>
+      </section>
+
+      <section class="chapter" id="capitulo-3">
+        <p class="chapter-kicker">Capítulo 03</p>
+        <h2>Metodología</h2>
+
+        <h3 id="diseno-de-la-investigacion">3.1 Diseño de la investigación</h3>
+        <p>
+          El carácter de esta investigación se enmarca en un enfoque cuantitativo de corte
+          transversal, es decir, los datos son recopilados en un momento o tiempo único. Además,
+          se sitúa bajo un modelo cuasiexperimental, ya que en lugar de registrar datos de forma
+          pasiva se ejerce una manipulación deliberada para algunos de los inputs del LBS de
+          estudio, en este caso, alterando sistemáticamente las coordenadas de geolocalización
+          de origen para la consulta de datos y aplicando condiciones de búsqueda concretas que
+          serán explicadas más adelante. Todo esto con el objetivo de evaluar la reacción del
+          algoritmo ante diferentes estímulos y poder analizar un entorno sobre el que no se tiene
+          control ni conocimiento real de su código interno.
+        </p>
+        <p>
+          En cuanto al alcance, la investigación es correlacional, pues pretende estudiar la
+          relación estadística entre conceptos como la calidad reputacional de los recursos, su
+          visibilidad digital y la distancia geográfica desde determinados puntos de origen. Por
+          otro lado, también posee un alcance explicativo, ya que su propósito reside en
+          cuantificar las consecuencias generadas por el algoritmo.
+        </p>
+        <p>
+          La metodología central está fundamentada en una comparativa entre una de las
+          mayores herramientas de evaluación reputacional digital y el LBS (Location-Based
+          Services) más usado:
+        </p>
+        <ul>
+          <li>
+            <strong>TripAdvisor:</strong> es el origen de calidad para la recolección de los datos debido a su rol
+            específico de evaluación reputacional (eWOM), ofrece rankings según popularidad,
+            relevancia y calidad de cada uno de los recursos que serán recopilados en la muestra
+            (Filieri y McLeay, 2014).
+          </li>
+          <li>
+            <strong>Google Maps:</strong> es el objeto de estudio principal de la investigación, seleccionado frente
+            a otros LBS (Location-Based Services) como Apple Maps debido a su transformación
+            de ser un mapa digital a una plataforma infraestructural (Plantin et al., 2018),
+            consolidando un monopolio en el sector de la tecnología móvil.
+          </li>
+        </ul>
+        <p>
+          Como anclaje espacial para el análisis se fija La Giralda como el Punto 0 del territorio,
+          idea proveniente del concepto <em>tourist-historic core</em> (Ashworth y Tunbridge, 1990) por el
+          que los mayores hitos patrimoniales de la Sevilla histórica se identifican como epicentros
+          de gravedad turística y nodos de máxima centralidad.
+        </p>
+        <p>
+          Tras estipular la muestra de la investigación, se establece una red de control espacial
+          para delimitar las consultas y extraer los datos, se definen las variables de estudio, y por
+          último se analizan los datos para estudiar los resultados perseguidos.
+        </p>
+
+        <h3 id="la-muestra">3.2 La muestra</h3>
+        <p>
+          La muestra de esta investigación se compone de registros de datos analíticos
+          correspondientes a los recursos turísticos de la ciudad de Sevilla siguiendo la
+          clasificación de los componentes básicos de la oferta turística propuesta por la
+          Organización Mundial del Turismo (1998). Diferenciamos tres categorías: atracciones
+          turísticas, restauración y alojamiento (a su vez dividido en hoteles y apartamentos
+          turísticos), abarcando las necesidades primarias del consumo turístico.
+        </p>
+        <p>
+          Para la selección de los recursos individuales que componen la muestra se han
+          establecido tres criterios:
+        </p>
+        <ol>
+          <li>
+            <strong>Posicionamiento orgánico por calidad:</strong> Se incluyen los recursos que muestran
+            las listas de ranking de TripAdvisor por orden de aparición, excluyendo aquellos
+            que se sitúen fuera del término urbano de Sevilla.
+          </li>
+          <li>
+            <strong>Alta tasa de aparición:</strong> Se incluyen los recursos que, independientemente del
+            ranking obtenido en TripAdvisor, aparecen más de un veinticinco por ciento de
+            las veces en las búsquedas desde los puntos de origen del muestreo (detallados
+            en el apartado 3.3 Red de Control Espacial) en Google Maps. Este porcentaje
+            representa un cuarto de la cuota total de aparición y marca la entrada de los
+            recursos a la ubicuidad espacial (O’Sullivan y Unwin, 2010), entendida como la
+            condición en la que un elemento puede ser omnipresente en todo el ámbito de
+            estudio.
+          </li>
+          <li>
+            <strong>Sesgo publicitario:</strong> Se incluyen los recursos que aparecen bajo la etiqueta
+            “Patrocinado”, ya que ocupan las posiciones prioritarias en la interfaz que el
+            usuario consume, tanto en TripAdvisor como en Google Maps.
+          </li>
+        </ol>
+        <p>
+          A partir del filtrado de los datos bajo los criterios anteriores, la muestra se compone de
+          un total de 142 recursos turísticos que son distribuidos de la siguiente manera:
+        </p>
+
+        <div class="table-wrap" id="tabla-3-1">
+          <table>
+            <caption><strong>Tabla 3.1</strong> · Desglose de la muestra según categorías de los recursos y criterios de inclusión (Elaboración propia)</caption>
+            <thead>
+              <tr>
+                <th>Categoría del recurso</th>
+                <th class="num">Posicionamiento orgánico por calidad</th>
+                <th class="num">Alta tasa de aparición</th>
+                <th class="num">Publicidad</th>
+                <th class="num">Total por categoría</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Atracciones turísticas</td>
+                <td class="num">25</td>
+                <td class="num">10</td>
+                <td class="num">0</td>
+                <td class="num"><strong>35</strong></td>
+              </tr>
+              <tr>
+                <td>Restauración</td>
+                <td class="num">25</td>
+                <td class="num">0</td>
+                <td class="num">7</td>
+                <td class="num"><strong>32</strong></td>
+              </tr>
+              <tr>
+                <td>Hoteles</td>
+                <td class="num">25</td>
+                <td class="num">0</td>
+                <td class="num">20</td>
+                <td class="num"><strong>45</strong></td>
+              </tr>
+              <tr>
+                <td>Apartamentos turísticos</td>
+                <td class="num">25</td>
+                <td class="num">0</td>
+                <td class="num">5</td>
+                <td class="num"><strong>30</strong></td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td>Muestra total</td>
+                <td class="num">100</td>
+                <td class="num">10</td>
+                <td class="num">32</td>
+                <td class="num">142</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <h3 id="red-de-control-espacial">3.3 Red de control espacial</h3>
+        <p>
+          Para llevar a cabo la investigación se han establecido un total de dieciocho nodos con
+          la intención de realizar las búsquedas pertinentes en Google Maps desde todos los
+          puntos necesarios. La selección de estos nodos se ha diseñado desde un modelo
+          basado en el muestreo espacial estratificado por cuadrícula con selección dirigida
+          (O’Sullivan y Unwin, 2010), el cual consiste en la superposición de una malla geométrica
+          regular sobre el área de estudio de manera que cada celda de la cuadrícula actúe como
+          espacio independiente, garantizando así una cobertura representativa de todo el
+          territorio de forma proporcional.
+        </p>
+        <p>
+          La ubicación final de los nodos dentro de esta malla responde a dos criterios
+          metodológicos que garantizan la validez de los datos a extraer:
+        </p>
+        <ul>
+          <li>
+            La restricción de, como máximo, un único nodo por estrato, de manera que se garantice
+            el equilibrio del modelo y evite autocorrelaciones espaciales.
+          </li>
+          <li>
+            La exclusión de cuadrantes por solapamiento y/o ausencia de población, evitando
+            aquellos que previamente estén cubiertos por el radio de otro nodo próximo, o por la no
+            existencia de tejido urbano turístico por la falta de hitos turísticos o de población, de esta
+            manera respondiendo al principio de eficiencia del muestreo (Cochran, 1977) y
+            pretendiendo reducir la recolección de datos no representativos.
+          </li>
+        </ul>
+        <p>
+          El resultado del diseño es la red de nodos de control observables en la Figura 3.1.
+          Muestreo espacial estratificado por cuadrícula con selección dirigida (Elaboración
+          propia), donde cada uno de estos puntos cuenta con un radio de influencia de un
+          kilómetro mostrando su área de captura de resultados. Estas serán las ubicaciones
+          concretas que actuarán como puntos de origen para las búsquedas, permitiendo obtener
+          datos para cuantificar las variables de estudio.
+        </p>
+
+        <figure class="figure" id="fig-3-1">
+          <div class="figure-frame">
+            <a href="../../assets/img/fig-3-1-muestreo-espacial.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="../../assets/img/fig-3-1-muestreo-espacial.jpg"
+                   alt="Mapa cartográfico de Sevilla con la cuadrícula de muestreo y los dieciocho nodos de control."
+                   width="1299" height="1299" loading="lazy">
+            </a>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 3.1</span>
+            <span>Mapa cartográfico de la ciudad de Sevilla con muestreo espacial estratificado por cuadrícula con selección dirigida (Elaboración propia).</span>
+          </figcaption>
+        </figure>
+
+        <h3 id="extraccion-de-datos">3.4 Extracción de datos</h3>
+        <p>
+          El trabajo de campo realizado para la recolección de los datos de la muestra se ha
+          llevado a cabo en el marco temporal de los días once, doce, trece y catorce de marzo
+          de dos mil veintiséis, una delimitación planteada con la intención de disminuir la alta
+          volatilidad del algoritmo de recomendación.
+        </p>
+        <p>
+          Según Lewandowski (2015) los LBS (Location-Based Services) indexan, actualizan y
+          reordenan la información en tiempo real según fluctuaciones del entorno, por lo que
+          concentrar la extracción en un breve período de tiempo permite disminuir el ruido y
+          conseguir resultados fidedignos.
+        </p>
+        <p>
+          Para cada recurso turístico seleccionado en la muestra se ha procedido a la extracción
+          de los siguientes datos:
+        </p>
+
+        <div class="table-wrap" id="tabla-3-2">
+          <table>
+            <caption><strong>Tabla 3.2</strong> · Datos recogidos en la muestra (Elaboración propia)</caption>
+            <thead>
+              <tr>
+                <th>Dato</th>
+                <th>Descripción</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Nombre</strong></td>
+                <td>Nombre con el que aparece el recurso en los motores de búsqueda.</td>
+              </tr>
+              <tr>
+                <td><strong>Categoría funcional</strong></td>
+                <td>Categoría con la que el recurso se identifica funcionalmente. Puede ser: atracción turística, restauración, hotel o apartamento.</td>
+              </tr>
+              <tr>
+                <td><strong>Origen</strong></td>
+                <td>Información de origen según proceda de los rankings de TripAdvisor, por alta tasa de aparición en las búsquedas por nodo (de aquí en adelante denominado como “intruso”) o si es publicidad.</td>
+              </tr>
+              <tr>
+                <td><strong>Número total de reseñas</strong></td>
+                <td>Número de opiniones del recurso medido en cada una de las plataformas (TripAdvisor y Google Maps).</td>
+              </tr>
+              <tr>
+                <td><strong>Puntuación</strong></td>
+                <td>Nota del recurso medida en estrellas (en una escala de cero a cinco) en cada una de las plataformas (TripAdvisor y Google Maps).</td>
+              </tr>
+              <tr>
+                <td><strong>Posición en el ranking</strong></td>
+                <td>Número de posicionamiento en el ranking de las listas consultadas de TripAdvisor (si aparece listado).</td>
+              </tr>
+              <tr>
+                <td><strong>Proximidad al Punto 0</strong></td>
+                <td>Información sobre la distancia con respecto al definido anteriormente como Punto 0: La Giralda. Se mide la distancia (en metros) hasta el recurso haciendo uso de una línea recta en la plataforma de Google Maps.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          Para evaluar la reacción de Google Maps y obtener los resultados según
+          posicionamiento que permitiría posteriormente el cálculo de variables definidas en el
+          siguiente apartado, se realizaron búsquedas desde las coordenadas de cada uno de los
+          dieciocho nodos de control (Figura 3.1. Muestreo espacial estratificado por cuadrícula
+          con selección dirigida) usando los inputs: atracciones turísticas, restaurantes, hoteles y
+          apartamentos cerca de mí, usando tres patrones de búsqueda diferentes:
+        </p>
+
+        <div class="table-wrap" id="tabla-3-3">
+          <table>
+            <caption><strong>Tabla 3.3</strong> · Patrones de búsqueda (Elaboración propia)</caption>
+            <thead>
+              <tr>
+                <th>Patrón de búsqueda</th>
+                <th>Descripción</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Local Packs</strong></td>
+                <td>Consiste en la captura de los bloques de resultados locales que Google selecciona y muestra en su interfaz. Estos Local Packs representan el filtro de atención comercial más poderoso del servicio, reduciendo la oferta de una zona en tríadas (Google, s. f.). Es el factor determinante para la categorización de recursos como “intrusos” (establecimiento con tasa de aparición igual o superior al veinticinco por ciento).</td>
+              </tr>
+              <tr>
+                <td><strong>Google Maps “Libre”</strong></td>
+                <td>Consultas realizadas dentro de la interfaz de Google Maps permitiendo el reposicionamiento del mapa según búsqueda emulando la navegación espontánea real del usuario. Para este patrón de búsqueda, los inputs en el caso de los restaurantes y los hoteles se introducen haciendo uso de la categoría “Restaurantes” y “Hoteles” de la propia interfaz.</td>
+              </tr>
+              <tr>
+                <td><strong>Google Maps “Forzado”</strong></td>
+                <td>Consultas forzadas dentro del rango delimitado del nodo que obligan al algoritmo a mostrar resultados propios de éste en lugar de recomendar recursos ajenos a él.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="variables-de-estudio">3.5 Variables de estudio</h3>
+        <p>
+          Para llevar a cabo el análisis empírico de esta investigación, y ante la ausencia en la
+          literatura académica previa de un marco cuantitativo estandarizado que mida el impacto
+          territorial de los algoritmos LBS en el turismo, se ha procedido a diseñar un sistema de
+          variables estadístico ad hoc.
+        </p>
+        <p>
+          Por tanto, todas las variables, formulaciones matemáticas y definiciones detalladas a
+          continuación son constructos metodológicos de elaboración propia y originales de esta
+          investigación. Su función principal es operativizar y traducir a datos métricos los
+          conceptos cualitativos y sociológicos abordados en el marco teórico.
+        </p>
+
+        <div class="variable-list">
+          <article class="variable-card" id="v1">
+            <header class="variable-head">
+              <span class="variable-code">V1</span>
+              <h4>Volumen de evaluación reputacional</h4>
+            </header>
+            <dl class="variable-body">
+              <div class="variable-row">
+                <dt>Definición</dt>
+                <dd>
+                  <p>Variable que cuantifica la cantidad total de opiniones emitidas por los usuarios sobre un recurso turístico entre cada una de las plataformas de estudio.</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Subvariables</dt>
+                <dd>
+                  <ul>
+                    <li><strong>V1a:</strong> total de reseñas en Google Maps.</li>
+                    <li><strong>V1b:</strong> total de reseñas acumuladas en TripAdvisor.</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Fórmula</dt>
+                <dd>
+                  <div class="formula">V<sub>1</sub> = V<sub>1a</sub> + V<sub>1b</sub></div>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Justificación turística</dt>
+                <dd>
+                  <p class="justification">El volumen de reseñas es uno de los principales indicadores de la demanda, representando el flujo real de visitantes que ha recibido un recurso a lo largo del tiempo y que, además, han decidido valorarlo.</p>
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="variable-card" id="v2">
+            <header class="variable-head">
+              <span class="variable-code">V2</span>
+              <h4>Calificación reputacional</h4>
+            </header>
+            <dl class="variable-body">
+              <div class="variable-row">
+                <dt>Definición</dt>
+                <dd>
+                  <p>Variable que expresa la nota asignada al recurso turístico (en una escala de cero a cinco) ponderada entre la perteneciente a Google Maps y TripAdvisor.</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Subvariables</dt>
+                <dd>
+                  <ul>
+                    <li><strong>V2a:</strong> puntuación en Google Maps.</li>
+                    <li><strong>V2b:</strong> puntuación en TripAdvisor.</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Fórmula</dt>
+                <dd>
+                  <div class="formula">
+                    <span>V<sub>2</sub> ponderada =</span>
+                    <span class="fraction">
+                      <span class="num">(V<sub>2a</sub> · V<sub>1a</sub>) + (V<sub>2b</sub> · V<sub>1b</sub>)</span>
+                      <span class="den">V<sub>1a</sub> + V<sub>1b</sub></span>
+                    </span>
+                  </div>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Justificación turística</dt>
+                <dd>
+                  <p class="justification">La calificación reputacional representa la calidad percibida del recurso en el entorno digital. La variable V2, al ser ponderada, actúa como la medida más realista de calidad consolidada evitando que notas muy altas derivadas de un bajo número de reseñas en alguna de las plataformas de consulta distorsionen la investigación.</p>
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="variable-card" id="v3">
+            <header class="variable-head">
+              <span class="variable-code">V3</span>
+              <h4>Posición en ranking</h4>
+            </header>
+            <dl class="variable-body">
+              <div class="variable-row">
+                <dt>Definición</dt>
+                <dd>
+                  <p>Variable que determina la existencia del recurso en las listas de TripAdvisor y su posición exacta en los rankings.</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Subvariable</dt>
+                <dd>
+                  <p><strong>V3a:</strong> subvariable dicotómica donde el 1 representa la existencia en rankings de TripAdvisor y 0 la no existencia.</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Justificación turística</dt>
+                <dd>
+                  <p class="justification">La posición en el ranking de TripAdvisor funciona como un anclaje del recurso a la calidad reputacional evitando el sesgo de proximidad. Sirve para evaluar si la meritocracia tradicional de los recursos turísticos coincide o no con las recomendaciones de los LBS (Location-Based Services).</p>
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="variable-card" id="v4">
+            <header class="variable-head">
+              <span class="variable-code">V4</span>
+              <h4>Grado de presencia algorítmica</h4>
+            </header>
+            <dl class="variable-body">
+              <div class="variable-row">
+                <dt>Definición</dt>
+                <dd>
+                  <p>Variable que mide la presencia de un recurso turístico según su aparición en la interfaz del usuario tras introducir los inputs en los diferentes patrones de búsqueda establecidos para cada uno de los nodos seleccionados en la Figura 3.1. Muestreo espacial estratificado por cuadrícula con selección dirigida.</p>
+                  <p>Para la ponderación de la variable, distintos pesos son asignados según el patrón de búsqueda por el que aparecen, siendo un 50% por Local Packs, un 40% por Google Maps “Libre” y un 10% por Google Maps “Forzado”, fundamentándose en la jerarquía de retención del usuario en los LBS (Location-Based Services) (Google, s. f.), de manera que el Local Pack representa la visibilidad máxima (presenta el mínimo esfuerzo de búsqueda) seguido del uso espontáneo del mapa, mientras que la búsqueda forzada exige intencionalidad y condicionamiento hacia el algoritmo.</p>
+                  <p>A su vez, cada subvariable es calculada bajo la lógica del rango recíproco 1/n (escalado desde 100 para trabajar con valores enteros) y el fenómeno de la fricción cognitiva (Craswell et al., 2008), donde n es el orden de aparición dentro del patrón de búsqueda usado (ej. un recurso que aparece en la posición 3 de un Local Pack tendrá una puntuación de 100/3).</p>
+                  <p>Para los patrones de búsqueda Google Maps “Libre” y Google Maps “Forzado” se acotan los resultados a los siete primeros resultados, al ser estos los que aparecen realizando la consulta sin hacer scroll.</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Subvariables</dt>
+                <dd>
+                  <ul>
+                    <li><strong>V4a:</strong> puntuación derivada del número de apariciones del recurso en Local Packs.</li>
+                    <li><strong>V4b:</strong> puntuación derivada del número de apariciones del recurso a través del patrón de búsqueda Google Maps “Libre”.</li>
+                    <li><strong>V4c:</strong> puntuación derivada del número de apariciones del recurso a través del patrón de búsqueda Google Maps “Forzado”.</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Fórmula</dt>
+                <dd>
+                  <div class="formula">V<sub>4</sub> ponderada = (V<sub>4a</sub> · 0,5) + (V<sub>4b</sub> · 0,4) + (V<sub>4c</sub> · 0,1)</div>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Justificación turística</dt>
+                <dd>
+                  <p class="justification">El grado de presencia algorítmica mide el nivel de control algorítmico sobre los recursos de la muestra en Google Maps, de manera que permite entender en qué grado los prioriza o invisibiliza, además de encontrar correlaciones al cruzarla con otras variables.</p>
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="variable-card" id="v5">
+            <header class="variable-head">
+              <span class="variable-code">V5</span>
+              <h4>Proximidad al Punto 0</h4>
+            </header>
+            <dl class="variable-body">
+              <div class="variable-row">
+                <dt>Definición</dt>
+                <dd>
+                  <p>Variable que representa la distancia lineal, expresada en metros, entre la ubicación del recurso turístico y el definido como Punto 0 (La Giralda).</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Justificación turística</dt>
+                <dd>
+                  <p class="justification">Al cruzarse con otras variables, permite demostrar si Google Maps favorece o castiga a los recursos según su distancia frente al nodo de actividad principal.</p>
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="variable-card" id="v6">
+            <header class="variable-head">
+              <span class="variable-code">V6</span>
+              <h4>Grado de desviación reputacional</h4>
+            </header>
+            <dl class="variable-body">
+              <div class="variable-row">
+                <dt>Definición</dt>
+                <dd>
+                  <p>Variable que mide en valores absolutos, la diferencia entre las puntuaciones obtenidas entre Google Maps y TripAdvisor, y respectivamente cada una con respecto a V2 ponderada.</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Subvariables</dt>
+                <dd>
+                  <ul>
+                    <li><strong>V6a:</strong> diferencia entre la puntuación en Google Maps y TripAdvisor.</li>
+                    <li><strong>V6b:</strong> diferencia entre la nota de Google Maps y V2 ponderada.</li>
+                    <li><strong>V6c:</strong> diferencia entre la puntuación en TripAdvisor y V2 ponderada.</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Fórmulas</dt>
+                <dd>
+                  <div class="formula-list">
+                    <div class="formula">V<sub>6a</sub> = |V<sub>2a</sub> − V<sub>2b</sub>|</div>
+                    <div class="formula">V<sub>6b</sub> = |V<sub>2a</sub> − V<sub>2</sub> ponderada|</div>
+                    <div class="formula">V<sub>6c</sub> = |V<sub>2b</sub> − V<sub>2</sub> ponderada|</div>
+                  </div>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Justificación turística</dt>
+                <dd>
+                  <p class="justification">Refleja la realidad reputacional de un recurso en el entorno digital, evidenciando, si existe, la inflación de valoraciones y la procedencia de esta.</p>
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="variable-card" id="v7">
+            <header class="variable-head">
+              <span class="variable-code">V7</span>
+              <h4>Grado de atención turística digital por ubicación</h4>
+            </header>
+            <dl class="variable-body">
+              <div class="variable-row">
+                <dt>Definición</dt>
+                <dd>
+                  <p>Variable que relaciona el volumen de evaluación reputacional (V1) de un recurso con su proximidad al Punto 0 (V5).</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Fórmula</dt>
+                <dd>
+                  <div class="formula">
+                    <span>V<sub>7</sub> =</span>
+                    <span class="fraction">
+                      <span class="num">V<sub>1</sub></span>
+                      <span class="den">V<sub>5</sub></span>
+                    </span>
+                  </div>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Justificación turística</dt>
+                <dd>
+                  <p class="justification">Identifica áreas de saturación derivadas de la proximidad del recurso con respecto al nodo de actividad principal.</p>
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="variable-card" id="v8">
+            <header class="variable-head">
+              <span class="variable-code">V8</span>
+              <h4>Grado de capital reputacional digital</h4>
+            </header>
+            <dl class="variable-body">
+              <div class="variable-row">
+                <dt>Definición</dt>
+                <dd>
+                  <p>Variable que evalúa el volumen de evaluación reputacional (V1) (usando logaritmo en base 10 para normalizar el volumen) dividida entre la calidad reputacional (V2) del recurso.</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Fórmula</dt>
+                <dd>
+                  <div class="formula">
+                    <span>V<sub>8</sub> =</span>
+                    <span class="fraction">
+                      <span class="num">log<sub>10</sub>(V<sub>1</sub>)</span>
+                      <span class="den">V<sub>2</sub></span>
+                    </span>
+                  </div>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Justificación turística</dt>
+                <dd>
+                  <p class="justification">Cruzar la masa crítica de la demanda (medida como el volumen de evaluación reputacional) con el nivel de satisfacción (medida como la calidad reputacional) permite medir la densidad de su posicionamiento como recurso en el destino.</p>
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="variable-card" id="v9">
+            <header class="variable-head">
+              <span class="variable-code">V9</span>
+              <h4>Grado de visibilidad espacial algorítmica</h4>
+            </header>
+            <dl class="variable-body">
+              <div class="variable-row">
+                <dt>Definición</dt>
+                <dd>
+                  <p>Variable que relaciona el grado de presencia algorítmica (V4) de un recurso con su proximidad al Punto 0 (V5). Se hace uso de un factor de escala 100 para normalizar los resultados.</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Subvariables</dt>
+                <dd>
+                  <ul>
+                    <li><strong>V9a:</strong> relaciona el grado de presencia algorítmica por patrón de búsqueda Local Packs (V4a) entre su proximidad al Punto 0 (V5).</li>
+                    <li><strong>V9b:</strong> relaciona el grado de presencia algorítmica por patrón de búsqueda Google Maps “Libre” (V4b) entre su proximidad al Punto 0 (V5).</li>
+                    <li><strong>V9c:</strong> relaciona el grado de presencia algorítmica por patrón de búsqueda Google Maps “Forzado” (V4c) entre su proximidad al Punto 0 (V5).</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Fórmulas</dt>
+                <dd>
+                  <div class="formula-list">
+                    <div class="formula">
+                      <span>V<sub>9</sub> =</span>
+                      <span class="fraction"><span class="num">V<sub>4</sub></span><span class="den">V<sub>5</sub></span></span>
+                      <span>· 100</span>
+                    </div>
+                    <div class="formula">
+                      <span>V<sub>9a</sub> =</span>
+                      <span class="fraction"><span class="num">V<sub>4a</sub></span><span class="den">V<sub>5</sub></span></span>
+                      <span>· 100</span>
+                    </div>
+                    <div class="formula">
+                      <span>V<sub>9b</sub> =</span>
+                      <span class="fraction"><span class="num">V<sub>4b</sub></span><span class="den">V<sub>5</sub></span></span>
+                      <span>· 100</span>
+                    </div>
+                    <div class="formula">
+                      <span>V<sub>9c</sub> =</span>
+                      <span class="fraction"><span class="num">V<sub>4c</sub></span><span class="den">V<sub>5</sub></span></span>
+                      <span>· 100</span>
+                    </div>
+                  </div>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Justificación turística</dt>
+                <dd>
+                  <p class="justification">Cuantifica la relación entre las apariciones en búsquedas de un recurso y su distancia al nodo de más actividad, permitiendo analizar la intervención de Google Maps como LBS (Location-Based Services) en la experiencia del usuario.</p>
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="variable-card" id="v10">
+            <header class="variable-head">
+              <span class="variable-code">V10</span>
+              <h4>Grado de volumen de evaluación reputacional según plataformas</h4>
+            </header>
+            <dl class="variable-body">
+              <div class="variable-row">
+                <dt>Definición</dt>
+                <dd>
+                  <p>Variable que mide la proporción directa entre el volumen de evaluación reputacional generado en Google Maps y TripAdvisor.</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Fórmula</dt>
+                <dd>
+                  <div class="formula">
+                    <span>V<sub>10</sub> =</span>
+                    <span class="fraction">
+                      <span class="num">V<sub>1a</sub></span>
+                      <span class="den">V<sub>1b</sub></span>
+                    </span>
+                  </div>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Justificación turística</dt>
+                <dd>
+                  <p class="justification">Mide el origen de la evaluación reputacional de un recurso.</p>
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="variable-card" id="v11">
+            <header class="variable-head">
+              <span class="variable-code">V11</span>
+              <h4>Grado de presión turística digital</h4>
+            </header>
+            <dl class="variable-body">
+              <div class="variable-row">
+                <dt>Definición</dt>
+                <dd>
+                  <p>Variable que cruza el volumen de evaluación reputacional (V1) con el grado de presencia algorítmica (V4) de un recurso, identificando la tensión digital que soporta.</p>
+                  <p>Para su cálculo, se añade una constante de 0,1 a la variable V4 posibilitando así la operación con recursos con presencia algorítmica 0. Además, se divide el resultado final entre 100 aplicando un factor de normalización de escala.</p>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Subvariables</dt>
+                <dd>
+                  <ul>
+                    <li><strong>V11a:</strong> cruza el volumen de evaluación reputacional (V1) con el grado de presencia algorítmica por patrón de búsqueda Local Packs (V4a).</li>
+                    <li><strong>V11b:</strong> cruza el volumen de evaluación reputacional (V1) con el grado de presencia algorítmica por patrón de búsqueda Google Maps “Libre” (V4b).</li>
+                    <li><strong>V11c:</strong> cruza el volumen de evaluación reputacional (V1) con el grado de presencia algorítmica por patrón de búsqueda Google Maps “Forzado” (V4c).</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Fórmulas</dt>
+                <dd>
+                  <div class="formula-list">
+                    <div class="formula">
+                      <span>V<sub>11</sub> =</span>
+                      <span class="fraction"><span class="num">V<sub>1</sub></span><span class="den">V<sub>4</sub> + 0,1</span></span>
+                      <span>/ 100</span>
+                    </div>
+                    <div class="formula">
+                      <span>V<sub>11a</sub> =</span>
+                      <span class="fraction"><span class="num">V<sub>1</sub></span><span class="den">V<sub>4a</sub> + 0,1</span></span>
+                      <span>/ 100</span>
+                    </div>
+                    <div class="formula">
+                      <span>V<sub>11b</sub> =</span>
+                      <span class="fraction"><span class="num">V<sub>1</sub></span><span class="den">V<sub>4b</sub> + 0,1</span></span>
+                      <span>/ 100</span>
+                    </div>
+                    <div class="formula">
+                      <span>V<sub>11c</sub> =</span>
+                      <span class="fraction"><span class="num">V<sub>1</sub></span><span class="den">V<sub>4c</sub> + 0,1</span></span>
+                      <span>/ 100</span>
+                    </div>
+                  </div>
+                </dd>
+              </div>
+              <div class="variable-row">
+                <dt>Justificación turística</dt>
+                <dd>
+                  <p class="justification">Entendiendo un recurso con alta tensión o presión digital como aquel que, teniendo un alto volumen de evaluación reputacional (V1) es invisibilizado por el algoritmo ofreciendo un bajo grado de presencia algorítmica (V4): esta variable nos permite medir cuáles son los recursos que son premiados o castigados por el algoritmo a pesar de su volumen representativo digital.</p>
+                </dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+
+        <h3 id="herramientas-para-el-analisis">3.6 Herramientas para el análisis de datos</h3>
+        <p>
+          Para procesar y analizar la información recopilada en esta investigación, se han utilizado
+          diferentes herramientas informáticas y lenguajes de programación específicos:
+        </p>
+        <ul>
+          <li><strong>Microsoft Excel:</strong> herramienta para la creación del dataset.</li>
+          <li><strong>Python:</strong> lenguaje de programación usado para la creación de una interfaz de análisis y consultas de datasets.</li>
+          <li><strong>Pandas:</strong> librería específica para análisis y procesamiento de datos para el lenguaje Python.</li>
+          <li><strong>Flourish:</strong> web enfocada a la representación gráfica y visual de los resultados obtenidos.</li>
+          <li><strong>QGIS (Quantum Geographic Information System):</strong> software de Sistemas de Información Geográfica (SIG) para la elaboración de los mapas utilizados en la investigación.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="capitulo-4">
+        <p class="chapter-kicker">Capítulo 04</p>
+        <h2>Dispersión entre plataformas</h2>
+        <p class="lead">
+          Este capítulo tiene como objetivo principal analizar las discordancias entre TripAdvisor
+          y Google Maps sobre los recursos de la muestra. Para ello, serán objeto de estudio las
+          variables V6. Grado de Desviación Reputacional y V10. Grado de Volumen de
+          Evaluación Reputacional según plataformas.
+        </p>
+
+        <h3 id="analisis-de-desviaciones">4.1 Análisis de desviaciones</h3>
+        <p>
+          La evaluación de las desviaciones estudiadas en las subvariables V6a, V6b y V6c
+          permite cuantificar el grado de dispersión entre plataformas para los distintos recursos
+          recogidos en la muestra de esta investigación.
+        </p>
+
+        <figure class="figure" id="fig-4-1">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/29069001">
+            <script src="https://public.flourish.studio/resources/embed.js"></script>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 4.1</span>
+            <span>Gráfico de columnas agrupadas sobre las variables V6a, V6b y V6c (Elaboración propia, <a href="https://public.flourish.studio/visualisation/29069001/" target="_blank" rel="noopener noreferrer">public.flourish.studio/visualisation/29069001</a>).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          A partir del anterior gráfico que relaciona a través del eje X las cuatro tipologías de
+          recurso turístico estudiadas con las tres subvariables procedentes del grado de
+          desviación reputacional situadas en el eje Y, concluimos las siguientes ideas:
+        </p>
+        <ul>
+          <li>
+            V6b actúa como el indicador más estable para todas las categorías de recursos, es
+            decir, Google Maps es la plataforma con menos desviación sobre la realidad
+            reputacional digital.
+          </li>
+          <li>
+            Los hoteles y apartamentos se posicionan como las categorías con un consenso
+            reputacional diferencialmente mayor entre plataformas.
+          </li>
+          <li>
+            La restauración y las atracciones turísticas lideran la variabilidad reputacional entre
+            plataformas, indicando que la interacción digital de estos recursos es mucho más volátil.
+          </li>
+          <li>
+            La anomalía de V6b en la restauración es el caso más aislado de esta gráfica, tanto es
+            así que, situándose como la segunda categoría con más desviación reputacional, cuenta
+            con la menor de las desviaciones de la variable V6b.
+          </li>
+        </ul>
+        <p>
+          Esto nos da a entender que, Google Maps actúa como la infraestructura misma del
+          sector de la restauración (Srnicek, 2017), es decir, el capital reputacional digital de los
+          restaurantes en Sevilla no se desvía del promedio ponderado porque Google Maps es
+          en sí mismo el mercado.
+        </p>
+
+        <h3 id="dominancia-entre-plataformas">4.2 Dominancia entre plataformas</h3>
+        <p>
+          Para estudiar la dominancia entre TripAdvisor y Google Maps sobre cada una de las
+          tipologías de recursos de la muestra se ha analizado la variable V10 estableciendo un
+          criterio de clasificación basado en cuartiles creando tres escenarios posibles: la
+          dominancia de TripAdvisor (primer cuartil, con un valor inferior a 0,73 para la variable
+          V10), el equilibrio (correspondiente al rango intercuartílico comprendido entre los valores
+          0,73 y 6,23 para la variable V10) y la dominancia de Google Maps (siendo el último
+          cuartil, con un valor superior a 6,23 para la variable V10).
+        </p>
+
+        <figure class="figure" id="fig-4-2">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/29069659">
+            <script src="https://public.flourish.studio/resources/embed.js"></script>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 4.2</span>
+            <span>Gráfico de barras apiladas sobre la variable V10 (Elaboración propia, <a href="https://public.flourish.studio/visualisation/29069659/" target="_blank" rel="noopener noreferrer">public.flourish.studio/visualisation/29069659</a>).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          Del análisis realizado a partir del anterior gráfico surgen las siguientes conclusiones:
+        </p>
+        <ul>
+          <li>
+            <strong>El monopolio de Google Maps sobre las Atracciones Turísticas.</strong> Es la categoría que
+            representa el mayor desequilibrio reputacional entre plataformas, el 48,6% de los
+            atractivos turísticos patrimoniales de la ciudad de Sevilla se encuentran bajo la
+            dominancia digital de Google Maps, dejando un rango del 8,5% como retención en
+            TripAdvisor.
+          </li>
+          <li>
+            <strong>La restauración como el espacio más equilibrado de coexistencia reputacional.</strong> Esta
+            categoría destaca por su gran porcentaje (59,4%) de presencia reputacional entre
+            plataformas.
+          </li>
+          <li>
+            <strong>Los alojamientos vuelven a ser la excepción,</strong> siendo los hoteles y apartamentos los
+            sectores contrarios a las tendencias observadas en los anteriores sectores. La
+            dominancia de TripAdvisor sobre la reputación de estas categorías alcanza un 31,1% y
+            40% respectivamente frente a escasos 15,6% y 13,3% procedentes de la dominancia
+            de Google Maps. De igual forma, ambos sectores mantienen una alta tasa de equilibrio
+            (53,3% y 46,7%). Esta realidad demuestra que la planificación de las estancias en la
+            ciudad de Sevilla aún se rige por plataformas eWOM frente a los LBS (Location-Based
+            Services).
+          </li>
+        </ul>
+
+        <h3 id="plataformas-ewom-lbs">4.3 Plataformas eWOM y LBS</h3>
+        <p>
+          En el consumo turístico surge una dualidad entre los intereses de planificación previa y
+          los de consumo inmediato en el destino, de manera que los servicios de alojamiento
+          presentan un mayor arraigo en plataformas eWOM, mientras que las atracciones
+          turísticas y la restauración se imponen como sectores bajo la lógica de cubrir
+          necesidades inmediatas, subordinando la toma de decisiones a los servicios basados
+          en la localización LBS.
+        </p>
+        <p>
+          Aunque los datos evidencien este comportamiento, en realidad el equilibrio entre ambas
+          plataformas es lo más común, por lo que un alto porcentaje de los turistas consultará
+          ambos tipos de plataformas antes de tomar una decisión final.
+        </p>
+      </section>
+
+      <section class="chapter" id="capitulo-5">
+        <p class="chapter-kicker">Capítulo 05</p>
+        <h2>Reputación digital y territorio</h2>
+        <p class="lead">
+          En este capítulo será objeto de estudio la dimensión cuantitativa y cualitativa del capital
+          reputacional digital de la muestra. Para ello se analizarán los comportamientos de las
+          variables V1. Volumen de Evaluación Reputacional, V2. Calificación Reputacional,
+          V5. Proximidad al Punto 0 y V8. Grado de Capital Reputacional Digital.
+        </p>
+
+        <h3 id="masa-critica-digital">5.1 Masa crítica digital</h3>
+        <p>
+          Para entender la huella digital o capital reputacional digital de un recurso, el primer paso
+          es analizar el volumen de existencia de ese recurso en la red. Es el requisito principal
+          para poder ser juzgado y posicionado por el algoritmo, de manera que un número
+          extremadamente bajo de reseñas implicará, con alta probabilidad, la no aparición en las
+          búsquedas digitales.
+        </p>
+
+        <figure class="figure" id="fig-5-1">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/29063250">
+            <script src="https://public.flourish.studio/resources/embed.js"></script>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 5.1</span>
+            <span>Gráfico de barras según la variable V1 (Elaboración propia, <a href="https://public.flourish.studio/visualisation/29063250/" target="_blank" rel="noopener noreferrer">public.flourish.studio/visualisation/29063250</a>).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          Las atracciones turísticas se sitúan como el monopolio de la interacción digital en la
+          ciudad de Sevilla, con un total de 965.391 reseñas, superando con creces la suma del
+          resto de categorías. Se trata de una desproporción que evidencia a las atracciones
+          turísticas como los recursos con más volumen reputacional del territorio.
+        </p>
+        <p>
+          Por otro lado, los hoteles y la restauración cuentan con volúmenes similares, 156.508 y
+          134.120 reseñas respectivamente.
+        </p>
+        <p>
+          Por último, los apartamentos turísticos son minoría, presentando un volumen de 12.902
+          reseñas, lo cual es coherente con su menor capacidad de carga diaria frente a hoteles,
+          restaurantes o atracciones turísticas.
+        </p>
+        <p>
+          La explicación de esta desigualdad sobre la masa crítica entre categorías viene dada
+          por tres razones principales: Sevilla es una ciudad que fundamenta su tipología turística
+          en el patrimonio material e inmaterial, es su recurso más importante y la motivación
+          principal del turista para visitarla. La capacidad de carga diaria de estos recursos es
+          notablemente superior a la del resto de categorías, lo que provoca una mayor exposición
+          y facilidad para ser reseñada. Además, juega un papel importante el anteriormente
+          explicado Efecto Mateo, produciendo un crecimiento exponencial constante sobre la
+          huella digital de los recursos.
+        </p>
+        <p>
+          Un gran número de reseñas en un recurso no podrá ser considerado indicador de
+          excelencia, sino que lo será de popularidad o afluencia, sea su calificación positiva,
+          neutral o negativa.
+        </p>
+
+        <h3 id="calificacion-reputacional">5.2 Calificación reputacional</h3>
+        <p>
+          El volumen de reseñas tiene una consecuencia directa sobre los recursos, una variable
+          incluso más importante que la anterior, se trata de la calificación reputacional (V2). Será
+          objeto de estudio esta variable frente a las plataformas TripAdvisor y Google Maps para
+          analizar cómo se distribuyen las calificaciones.
+        </p>
+
+        <figure class="figure" id="fig-5-2">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/29060655">
+            <script src="https://public.flourish.studio/resources/embed.js"></script>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 5.2</span>
+            <span>Gráfico de violín según la variable V2 (Elaboración propia, <a href="https://public.flourish.studio/visualisation/29060655/" target="_blank" rel="noopener noreferrer">public.flourish.studio/visualisation/29060655</a>).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          El gráfico anterior muestra una dinámica anteriormente tratada en el planteamiento del
+          problema que aborda esta investigación: la inflación de valoraciones o también
+          interpretable como <em>positivity bias</em> (sesgo de positividad) bajo el principio de Pollyanna
+          (Matlin y Stang, 1978). La mayoría de los valores de la variable V2 se sitúan en la franja
+          comprendida entre 4 y 5, confirmando así que valores inferiores a 4 resultan ser muy
+          inusuales en el ecosistema digital turístico de la ciudad, el algoritmo se limita a opacarlos
+          o invisibilizarlos.
+        </p>
+        <p>
+          Por un lado, TripAdvisor representa una distribución de la calificación reputacional
+          progresiva, comportamiento propio de plataformas eWOM orientadas hacia la
+          planificación de las estancias turísticas. Este tipo de interfaces muestran una
+          representación de la calidad más realista, actuando como filtro previo a la experiencia
+          turística.
+        </p>
+        <p>
+          Por otro lado, Google Maps muestra una distribución más agrupada y menos crítica de
+          la calidad de los recursos, pues la mayoría de ellos se sitúan en el rango comprendido
+          entre 4,3 y 4,8. Es fruto de un comportamiento del usuario impulsivo e inmediato, propio
+          de los LBS, actúan como herramientas que permiten exteriorizar una opinión en
+          momentos puntuales.
+        </p>
+        <p>
+          A diferencia de la masa crítica digital, este sí es un indicador de excelencia. La
+          problemática viene dada por su alta volatilidad cuando el número de reseñas es bajo,
+          por lo que no se podrá considerar la calidad de un recurso sin entender ambas variables
+          juntas, es a lo que llamamos el capital reputacional.
+        </p>
+
+        <h3 id="capital-reputacional">5.3 Capital reputacional</h3>
+        <p>
+          A partir del volumen y la calificación obtenemos la variable V8. Grado de capital
+          reputacional digital. Este valor mide el nivel de confianza, autoridad y prestigio que un
+          recurso posee en el entorno digital, basado en las interacciones, reseñas y en general
+          en su huella digital. Para visualizarlo, se facilita el siguiente diagrama de dispersión
+          relacionando V2 y V1, añadiendo el valor de V8 como escala de intensidad de color.
+        </p>
+
+        <figure class="figure" id="fig-5-3">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/29063333">
+            <script src="https://public.flourish.studio/resources/embed.js"></script>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 5.3</span>
+            <span>Diagrama de dispersión sobre las variables V1 y V2, con escala de color basada en la variable V8 (Elaboración propia, <a href="https://public.flourish.studio/visualisation/29063333/" target="_blank" rel="noopener noreferrer">public.flourish.studio/visualisation/29063333</a>).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          El capital reputacional debe entenderse como una variable de flujo que mide la
+          capacidad de un recurso para convertir su presencia digital en una posición favorable o
+          dominante en el mercado. En el caso de esta investigación podemos afirmar lo siguiente:
+        </p>
+        <ul>
+          <li>
+            La correlación que se observa en el diagrama de dispersión confirma el fenómeno de la
+            Teoría de la Prueba Social (Cialdini, 1984), por el que las personas imitan acciones de
+            los demás para determinar comportamientos correctos, asumiendo que las acciones
+            colectivas son las más seguras y válidas: un recurso con una calificación de 4,9 con un
+            volumen reputacional de 100 reseñas es considerado de frágil capital reputacional,
+            mientras que otro con una nota de 4,3 y más de 10.000 reseñas resulta ser un recurso
+            con fuerte capital reputacional. Por tanto, cuanto mayor sea el volumen de reseñas (V1)
+            de un elemento, más difícil será que su calificación (V2) fluctúe, consolidándose así en
+            el entorno digital como un recurso de autoridad.
+          </li>
+          <li>
+            Como es lógico, el capital reputacional es un valor acumulativo, es decir, los recursos
+            con un alto valor en la variable V8 han alcanzado la fase de madurez en la red, por lo
+            que el algoritmo los posicionará por su histórico de comportamiento en lugar de por sus
+            propias características, originando de esta manera una retroalimentación positiva
+            constante.
+          </li>
+          <li>
+            Por último, también es un valor indicador de la fiabilidad de un recurso, ya que aquellos
+            puntos que tienen un color más blanco suelen ser de reciente creación o de baja
+            atención pública (ej. Mosaico Guadalquivir, Reja del Diablo o Rey de Sevilla Flats
+            Macarena), mientras que los recursos con puntos cercanos al color negro son de alta
+            consistencia (ej. Plaza de España, Real Alcázar de Sevilla o Catedral de Sevilla).
+          </li>
+        </ul>
+        <p>
+          Entendemos entonces esta variable como la máxima representatividad de la huella
+          digital de un recurso en el nivel digital del sector turístico de la ciudad de Sevilla.
+        </p>
+
+        <h3 id="huella-territorial">5.4 Huella territorial</h3>
+        <p>
+          El capital reputacional digital es una variable que está altamente influenciada por la
+          localización de los recursos que evalúa, pues el volumen de reseñas de la oferta turística
+          dependerá en gran medida de la afluencia de personas que transiten por las calles
+          donde se ubican dichos atractivos.
+        </p>
+        <p>
+          Es importante visualizar la distribución física de la muestra antes de analizar su
+          comportamiento, para ello, se ha elaborado un mapa de calor evidenciando las zonas
+          de mayor saturación.
+        </p>
+
+        <figure class="figure" id="fig-5-4">
+          <div class="figure-frame">
+            <a href="../../assets/img/fig-5-4-huella-territorial.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="../../assets/img/fig-5-4-huella-territorial.jpg"
+                   alt="Mapa de calor de los recursos turísticos de la muestra en Sevilla."
+                   width="1300" height="849" loading="lazy">
+            </a>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 5.4</span>
+            <span>Mapa de calor de los recursos de la muestra (Elaboración propia).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          Se evidencia una concentración máxima en el casco histórico de la ciudad, siendo el
+          epicentro de este el Punto 0 de la investigación, La Giralda, así como La Catedral de
+          Sevilla. Esta zona actúa como un polo de atracción para la oferta turística, buscando los
+          beneficios de una mayor afluencia de personas diariamente.
+        </p>
+        <p>
+          Existen, además, algunas zonas con una leve concentración, destacando Plaza de
+          España y sus alrededores (Parque de María Luisa y Real Alcázar de Sevilla) así como
+          el Puente de Triana y la Calle San Jacinto.
+        </p>
+        <p>
+          Por último, la existencia de recursos en la periferia resulta escasa en comparación con
+          las anteriores zonas, incluso dejando a algunos distritos de la ciudad totalmente vacíos
+          de oferta turística.
+        </p>
+
+        <h3 id="reputacion-y-proximidad">5.5 Reputación y proximidad</h3>
+        <p>
+          Resulta de interés estudiar la relación entre el capital reputacional digital de un recurso
+          y su proximidad a puntos de atención pública consolidados, pues como se ha explicado
+          anteriormente, la localización es un factor determinante para la viabilidad online de los
+          atractivos turísticos.
+        </p>
+        <p>
+          Para analizar esta relación, se ha elaborado un diagrama multivariante que relaciona,
+          por categoría de recurso y color, el volumen reputacional (V1) con la proximidad al Punto
+          0 (V5), cuantificando el capital reputacional (V8) como el tamaño de los puntos
+          equivalentes a los recursos.
+        </p>
+
+        <figure class="figure" id="fig-5-5">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/29064185">
+            <script src="https://public.flourish.studio/resources/embed.js"></script>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 5.5</span>
+            <span>Diagrama multivariante por categoría de recurso según las variables V1, V5 y V8 (Elaboración propia, <a href="https://public.flourish.studio/visualisation/29064185/" target="_blank" rel="noopener noreferrer">public.flourish.studio/visualisation/29064185</a>).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          A través de las líneas de tendencia resultantes del gráfico resultan las siguientes
+          conclusiones:
+        </p>
+        <ul>
+          <li>
+            Las atracciones turísticas presentan un colapso periférico, la línea de tendencia de esta
+            categoría sufre una caída en picado a partir de los 3km distancia al Punto 0 (La Giralda).
+            Esto quiere decir que el consumo del patrimonio es muy centralizado, de forma que a
+            medida que se alejan del casco histórico, los recursos de esta categoría pierden su
+            masa crítica digital exponencialmente, ya sea por su poca relevancia o directamente la
+            no existencia.
+          </li>
+          <li>
+            Por otro lado, el comportamiento de la restauración y los apartamentos presenta una
+            tendencia lineal, prácticamente plana, indicando que su capacidad para generar capital
+            reputacional digital es independiente de su distancia al Punto 0. Es una anomalía en el
+            pensamiento público, puesto que la saturación de restaurantes y apartamentos en el
+            casco histórico de la ciudad buscando rentabilidades altas derivadas de la actividad
+            turística es un problema que está a la orden del día.
+          </li>
+          <li>
+            Por último, la categoría de hoteles presenta una ligera tendencia positiva a medida que
+            se aleja del Punto 0, demostrando así que la periferia urbana es capaz de sostener este
+            tipo de establecimientos manteniendo un capital reputacional relevante. Es una
+            tendencia lógica, puesto que la construcción de este tipo de negocios necesita ocupar
+            grandes espacios, algo muy complicado en las zonas céntricas de la ciudad.
+          </li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="capitulo-6">
+        <p class="chapter-kicker">Capítulo 06</p>
+        <h2>Presencia y visibilidad algorítmica</h2>
+        <p class="lead">
+          Este capítulo aborda la variable V4. Grado de Presencia Algorítmica, la cual determina
+          el tipo de exposición de un recurso en el LBS de estudio, así como su relación con V5.
+          Proximidad al Punto 0 dando lugar a V9. Grado de Visibilidad Espacial Algorítmica.
+        </p>
+
+        <h3 id="patrones-de-busqueda">6.1 Patrones de búsqueda</h3>
+        <p>
+          Un diagrama de Sankey es un modelo de representación gráfica especializado en
+          visualizar flujos de datos y transferencias entre diferentes sistemas o estados,
+          caracterizado por que el grosor de las líneas y flechas mostradas es estrictamente
+          proporcional a la magnitud de la cantidad que fluye a través de ellas (Riehmann, Hanfler
+          y Froehlich, 2005). Su uso en la analítica de datos es especialmente útil para rastrear la
+          trayectoria de los elementos de una muestra, permitiendo identificar de un solo vistazo
+          concentraciones, derivaciones y cuellos de botella.
+        </p>
+        <p>
+          Aplicando el modelo a esta investigación, se analiza y cuantifica el flujo de los recursos
+          turísticos desde su origen de recolección hasta su manifestación visual final (o
+          invisibilización) en los distintos patrones de búsqueda de la interfaz de Google Maps:
+        </p>
+
+        <figure class="figure" id="fig-6-1">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/29060277">
+            <script src="https://public.flourish.studio/resources/embed.js"></script>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 6.1</span>
+            <span>Diagrama de Sankey según el origen de los datos y su tipología de aparición algorítmica (Elaboración propia, <a href="https://public.flourish.studio/visualisation/29060277/" target="_blank" rel="noopener noreferrer">public.flourish.studio/visualisation/29060277</a>).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          Observamos cómo la mayoría de los recursos de la muestra que provienen de
+          TripAdvisor (64,7%) responden a la categorización de invisibilidad (entendida como la
+          no aparición de los recursos en los siete primeros resultados de los patrones de
+          búsqueda establecidos en la investigación), demostrando así que el algoritmo no trata
+          necesariamente el capital reputacional como un valor que deba otorgar visibilidad por sí
+          mismo.
+        </p>
+        <p>
+          En cuanto a la aparición en Local Packs (19%), encontramos un flujo muy equilibrado.
+          Se encuentran aquí trece recursos que provienen de TripAdvisor, seis categorizados
+          como intrusos (implican una tasa de aparición del recurso en los nodos de búsqueda
+          fijados superior al 25%) y ocho referentes a la publicidad. A partir de estos datos,
+          podemos concluir que los Local Packs están compuestos por varios niveles
+          determinantes para las apariciones:
+        </p>
+        <ul>
+          <li>
+            <strong>Primer nivel, basado en confianza y representando un 48%,</strong> es ocupado por
+            recursos con alta reputación digital, dando resultados que el usuario considera
+            “de calidad”.
+          </li>
+          <li>
+            <strong>Segundo nivel, basado en la rentabilidad.</strong> Comprende un 30% de las apariciones
+            y garantiza la sostenibilidad financiera del LBS mediante la mercantilización de
+            posiciones preferentes en las búsquedas.
+          </li>
+          <li>
+            <strong>Tercer nivel,</strong> un 22% de los resultados son categorizados como intrusos,
+            sugiriendo que hay recursos que el sistema prioriza independientemente de su
+            localización física por su recurrente aparición en diferentes nodos de búsqueda.
+          </li>
+        </ul>
+        <p>
+          Sobre las apariciones en Google Maps Libre (12,7%), el patrón de niveles se aplica
+          prácticamente igual que en los Local Packs, un 44,4% de las apariciones corresponden
+          a recursos procedentes de TripAdvisor, un 33,3% por publicidad y un 22,2%
+          categorizados como intrusos. Es una estructura de niveles que se aplica para todas las
+          búsquedas espontáneas en Google Maps.
+        </p>
+        <p>
+          La excepción viene dada en las apariciones en Google Maps Forzado (3,5%), de manera
+          que aquí el 100% de ellas pertenecen a recursos cuyo origen en la muestra es
+          TripAdvisor, ahora sí atendiendo directamente al capital reputacional de estos.
+        </p>
+
+        <h3 id="desigualdad-sectorial">6.2 Desigualdad sectorial</h3>
+        <p>
+          Al analizar la visibilidad de los recursos y su tipo de aparición se descubre que el
+          algoritmo de Google Maps atiende a cada sector o categoría de una manera diferente.
+        </p>
+
+        <figure class="figure" id="fig-6-2">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/29061457">
+            <script src="https://public.flourish.studio/resources/embed.js"></script>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 6.2</span>
+            <span>Gráfico de barras cuantificando el tipo de aparición según la categoría de los recursos (Elaboración propia, <a href="https://public.flourish.studio/visualisation/29061457/" target="_blank" rel="noopener noreferrer">public.flourish.studio/visualisation/29061457</a>).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          De nuevo, la invisibilidad es el dato predominante, confirmando una segmentación muy
+          selectiva por parte del algoritmo. Para este tipo de servicios LBS no todo recurso vale,
+          presenta una discriminación prácticamente igualada para todas las categorías
+          estudiadas.
+        </p>
+        <p>
+          Los datos sitúan a los hoteles como los líderes en publicidad, y es lógico, este sector
+          opera en un mercado muy maduro y competitivo en la ciudad de Sevilla. Para este tipo
+          de recursos, la visibilidad orgánica es insuficiente y optan por estrategias de inversión
+          publicitaria periódicas, asumiendo así que el retorno de la inversión será positivo.
+        </p>
+        <p>
+          En el caso de las atracciones turísticas, su visibilidad depende en gran medida de las
+          apariciones orgánicas en los motores de búsqueda de Google Maps, no se busca en
+          ellos una visibilidad pagada basada en publicidad, pues el algoritmo ya les otorga una
+          posición de privilegio por ser los puntos de mayor interés público de la ciudad, una
+          hegemonía frente a las demás categorías anteriormente analizadas.
+        </p>
+        <p>
+          La restauración presenta cierto equilibrio en su visibilidad, el usuario necesita resultados
+          inmediatos cuando realiza búsquedas de este tipo, de forma que es un escenario donde
+          la publicidad cobra un valor muy relevante. Los resultados orgánicos de los Local Packs
+          se imponen ante los de Google Maps Libre.
+        </p>
+        <p>
+          Por último, los apartamentos turísticos son los más afectados por el sesgo de visibilidad
+          algorítmica de Google Maps, de manera que obliga a esta categoría a refugiarse en
+          plataformas específicas como AirBnB. La publicidad resulta relevante para este tipo de
+          recursos, pues es la única forma que tienen, a priori, de aparecer en los resultados de
+          las búsquedas.
+        </p>
+
+        <h3 id="visibilidad-y-proximidad">6.3 Visibilidad y proximidad</h3>
+        <p>
+          Resulta importante cruzar la visibilidad de los recursos frente a su proximidad con el
+          denominado Punto 0 de la investigación, pues los resultados permiten identificar la
+          lógica que sigue el algoritmo de Google Maps para establecer sus apariciones en los
+          resultados de las búsquedas realizadas por los usuarios.
+        </p>
+        <p>
+          El siguiente gráfico es la representación gráfica de la variable V9. Grado de Visibilidad
+          Espacial Algorítmica y muestra las tendencias para cada una de las categorías de
+          recursos existentes en la muestra. Para analizarla, se ha acotado el análisis a un radio
+          máximo de 4km desde el Punto 0 con la intención de aislar el comportamiento del
+          algoritmo alrededor del núcleo de mayor densidad turística de Sevilla.
+        </p>
+
+        <figure class="figure" id="fig-6-3">
+          <div class="flourish-embed flourish-chart" data-src="visualisation/29063834">
+            <script src="https://public.flourish.studio/resources/embed.js"></script>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 6.3</span>
+            <span>Diagrama de dispersión según las variables V4 y V5 y categoría de recurso (Elaboración propia, <a href="https://public.flourish.studio/visualisation/29063834/" target="_blank" rel="noopener noreferrer">public.flourish.studio/visualisation/29063834</a>).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          Se evidencia a través de las líneas de tendencia que el grado de visibilidad de un recurso
+          no disminuye a medida que se aleja del Punto 0 o nodo de atención pública principal,
+          de hecho, presenta una pendiente positiva leve.
+        </p>
+        <p>
+          Si se atiende al tramo inicial del gráfico, es importante señalar que las líneas de
+          tendencia de las categorías de restauración, hoteles y apartamentos no parten del cero
+          absoluto, estas inician su recorrido a partir de los 400m-500m. Se trata de un
+          comportamiento derivado de la falta de este tipo de recursos en el entorno próximo al
+          Punto 0 en la muestra.
+        </p>
+        <p>
+          A partir de aquí, en el tramo comprendido entre los 500m y 1km, las líneas de tendencia
+          de todas las categorías, exceptuando las atracciones turísticas, nacen desde valores
+          notablemente bajos (siendo los dos máximos correspondientes a la categoría de
+          restauración con V4 = 25 y V4 = 61,6).
+        </p>
+        <p>Por encima de 1km:</p>
+        <ul>
+          <li>
+            La tendencia de la visibilidad de todas las categorías es ligeramente positiva a medida
+            que la distancia al Punto 0 aumenta.
+          </li>
+          <li>
+            Las atracciones turísticas resultan ser las más visibles y estables respecto a las demás
+            categorías.
+          </li>
+          <li>
+            Los sectores de la restauración y de los hoteles presentan un patrón de comportamiento
+            muy similar, siendo ligeramente superior la visibilidad y el crecimiento de este último.
+          </li>
+          <li>
+            El sector de los apartamentos, como vimos anteriormente, resulta ser el más invisible,
+            y, aunque consigue una ligera mejora al alejarse del centro, su visibilidad general se
+            mantiene ínfima, evidenciando una dependencia hacia plataformas externas.
+          </li>
+        </ul>
+
+        <h3 id="cartografia-segun-visibilidad">6.4 Cartografía según visibilidad</h3>
+        <p>
+          Para el final de este capítulo, se proyecta la variable V4 sobre la cartografía de la ciudad
+          de Sevilla con la finalidad de observar el comportamiento del algoritmo de Google Maps
+          de la manera más visual.
+        </p>
+
+        <figure class="figure" id="fig-6-4">
+          <div class="figure-frame">
+            <a href="../../assets/img/fig-6-4-cartografia-visibilidad.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="../../assets/img/fig-6-4-cartografia-visibilidad.jpg"
+                   alt="Mapa de Sevilla según la variable V4, grado de presencia algorítmica."
+                   width="1300" height="854" loading="lazy">
+            </a>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 6.4</span>
+            <span>Mapa de la ciudad de Sevilla según la variable V4 (Elaboración propia).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          Observando el centro del mapa se identifica una gran conjunción de puntos pequeños y
+          blancos alrededor del denominado Punto 0 de la investigación. Es en esta zona donde
+          se constituye la máxima densidad de recursos de la muestra, pero también la zona con
+          más invisibilidad por recurso.
+        </p>
+        <p>
+          Se entiende que, para evitar una especie de colapso algorítmico en los resultados de
+          las búsquedas ante la saturación de recursos, el algoritmo suprime las apariciones de
+          la mayoría, otorgando únicamente visibilidad a aquellos que destacan por su capital
+          reputacional digital.
+        </p>
+        <p>
+          Además, el mapa muestra la existencia de considerables puntos de visibilidad
+          algorítmica en nodos dispersos de la ciudad. La razón de este comportamiento reside
+          en una menor concentración de recursos por zonas, es el caso del Parque de los
+          Descubrimientos: Google Maps lo convierte en un reclamo turístico artificial desviando
+          la atención de los usuarios hacia zonas de menor saturación.
+        </p>
+      </section>
+
+      <section class="chapter" id="capitulo-7">
+        <p class="chapter-kicker">Capítulo 07</p>
+        <h2>Gobernanza digital</h2>
+        <p class="lead">
+          En este capítulo se usarán las variables V3. Posición en Ranking y V11. Grado de
+          Presión Turística Digital con el fin de analizar el papel del algoritmo como gobernador y
+          configurador del ecosistema digital en la ciudad de Sevilla.
+        </p>
+
+        <h3 id="realidad-fisica-representacion-digital">7.1 Realidad física y representación digital</h3>
+        <p>
+          Con el fin de comprender los mecanismos que el algoritmo de Google Maps utiliza en
+          su funcionamiento se necesita confrontar la realidad que dispone el territorio de la ciudad
+          de Sevilla con la representación digital que la plataforma hace de ella. Para ello, se hace
+          uso de la anterior cartografía, ahora superponiendo el mapa de visibilidad algorítmica
+          sobre el mapa de calor.
+        </p>
+
+        <figure class="figure" id="fig-7-1">
+          <div class="figure-frame">
+            <a href="../../assets/img/fig-7-1-superposicion-densidad-visibilidad.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="../../assets/img/fig-7-1-superposicion-densidad-visibilidad.jpg"
+                   alt="Mapa de superposición de la densidad física de recursos turísticos y su visibilidad algorítmica en Sevilla."
+                   width="1300" height="849" loading="lazy">
+            </a>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 7.1</span>
+            <span>Mapa de superposición de la densidad física de recursos y su visibilidad algorítmica (Elaboración propia).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          Al analizarlo, se concluye que el comportamiento del algoritmo de Google Maps actúa
+          de manera inversa para estas dos realidades (física y digital), por lo que realmente existe
+          una gobernanza digital sobre el territorio.
+        </p>
+        <p>
+          El centro resulta sufrir una especie de purga visual en el entorno digital por saturación
+          de recursos, pero es importante tener en cuenta que el algoritmo no lo invisibiliza por
+          completo. Al proyectar puntos de visibilidad tan grandes como los correspondientes a
+          La Giralda y La Catedral de Sevilla entre tantos puntos con visibilidad digital nula, se
+          consigue un efecto monopolizador de la atención, generando un efecto embudo por el
+          que Google Maps absorbe todo el tráfico de esta zona para concentrarlo en dos
+          recursos, transformando así un ecosistema físico muy diverso y competitivo en un
+          monopolio digital.
+        </p>
+        <p>
+          A partir de los 500 metros de distancia al Punto 0, en la zona de transición de color, se
+          sitúan los recursos más perjudicados por la imposición de visibilidad que ejecuta el
+          algoritmo. En este anillo se observa cómo la densidad de recursos es relevante, pero
+          existe una ausencia notable de puntos de visibilidad medianos o grandes. Esto ocurre
+          debido a que aún siguen demasiado cerca del nodo de mayor saturación como para no
+          ser afectados por el efecto embudo de la plataforma, y solo son mostrados aquellos
+          recursos que poseen una autoridad o capital reputacional digital suficiente para escapar
+          de esta dinámica.
+        </p>
+        <p>
+          Por último, se evidencia un efecto descentralizador del algoritmo. Es en las zonas más
+          alejadas y con menor saturación de la oferta donde la plataforma genera grandes puntos
+          de visibilidad, de manera que actúa como un creador de nodos de interés turístico
+          dispersos. Consigue así alterar los flujos turísticos expandiéndolos en un eje norte-sur
+          de la ciudad.
+        </p>
+
+        <h3 id="embudo-algoritmico">7.2 Embudo algorítmico</h3>
+        <p>
+          A partir del análisis de la distorsión que Google Maps ejerce sobre el territorio físico, es
+          necesario estudiar cuáles son las dinámicas que se usan para configurar el espacio
+          digital, y para ello, se ha elaborado un diagrama de dispersión granular que cruza la
+          variable V3. Posición en Ranking en el eje X con los diferentes patrones de búsqueda
+          en el eje Y, atendiendo a V11. Grado de Presión Turística Digital como el gradiente de
+          color del gráfico.
+        </p>
+
+        <figure class="figure" id="fig-7-2">
+          <div class="figure-frame">
+            <div class="flourish-embed flourish-scatter" data-src="visualisation/29061071">
+              <script src="https://public.flourish.studio/resources/embed.js"></script>
+              <noscript>
+                <img src="https://public.flourish.studio/visualisation/29061071/thumbnail" width="100%" alt="Dispersión granular de las variables V3 y V11 según patrón de búsqueda." />
+              </noscript>
+            </div>
+            <div class="flourish-fallback" data-for="visualisation/29061071">
+              <a href="https://public.flourish.studio/visualisation/29061071/visualisation.json?ref=embed-script">https://public.flourish.studio/visualisation/29061071/visualisation.json?ref=embed-script</a>
+            </div>
+          </div>
+          <figcaption>
+            <span class="fig-label">Figura 7.2</span>
+            <span>Diagrama de dispersión granular de las variables V3 y V11 según patrón de búsqueda (Elaboración propia).</span>
+          </figcaption>
+        </figure>
+
+        <p>
+          Sobre la categoría de invisibles (aquellos recursos que no aparecen en los siete
+          primeros resultados de las búsquedas según los patrones establecidos en la
+          investigación), se sitúa como el grupo de mayor concentración en el extremo derecho
+          del gráfico, ocupando puestos en el ranking de TripAdvisor del 1 al 33. El algoritmo está
+          ocultando sistemáticamente muchísimos recursos que, según la plataforma de eWOM
+          de referencia, son excelentes para los consumidores.
+        </p>
+        <p>
+          Además de esto, en esta misma categoría se encuentran los recursos de mayor presión
+          turística digital (medida por V11), es decir, el algoritmo tampoco está atendiendo a la
+          demanda orgánica y al volumen de interacción de los usuarios. Si recordamos la fórmula
+          que calcula esta variable (V11 = V1 / (V4 + 0,1) / 100), podemos identificar la presencia de los puntos
+          de color rojo como consecuencia de un efecto “cuello de botella” generado por el
+          algoritmo, de manera que los recursos con un alto número de reseñas cuya visibilidad
+          digital en los patrones de búsqueda es baja o nula, reciben un valor muy alto en esta
+          variable.
+        </p>
+        <p>
+          Por otro lado, al observar los tres patrones que componen la llamada visibilidad orgánica
+          (Local Packs, Google Maps Libre y Google Maps Forzado), se detecta una barrera de
+          entrada evidente: para que un recurso sea mostrado en este tipo de patrón de búsqueda
+          será una condición indispensable su excelencia previa, pero no será garantía de su
+          visibilidad. Es destacable el grado de la variable V11 que se observa en estos grupos,
+          tonos azules que no alcanzan siquiera matices morados. Esto se traduce como recursos
+          con un valor en V4 coherente con su número de reseñas, aliviando así su presión digital.
+        </p>
+        <p>
+          Por último, los anuncios presentan un comportamiento totalmente diferente al observado
+          en los anteriores patrones de búsqueda: la publicidad se sitúa dispersa a lo largo del eje
+          X, es decir, los recursos que aquí se sitúan poseen una posición en el ranking
+          generalmente baja. Se identifican algunos tonos azul oscuro y morados, respondiendo
+          a la lógica de pagar por visibilidad teniendo un número de reseñas considerablemente
+          bajo.
+        </p>
+        <p>
+          Este grupo explica el modelo de negocio de Google Maps, donde la plataforma
+          invisibiliza recursos con alta tracción orgánica sometiéndolos a una gran presión digital
+          para mostrar en su lugar recursos con validación social baja, dándoles así una posición
+          de visibilidad privilegiada a cambio de dinero.
+        </p>
+
+        <h3 id="distorsion-del-destino">7.3 Distorsión del destino</h3>
+        <p>
+          A través del cruce realizado de las dimensiones espaciales, reputacionales y de presión
+          turística digital, se evidencia un comportamiento de Google Maps que configura el
+          destino de la ciudad de Sevilla a partir de una gobernanza digital monopolizada.
+          Actúa como un planificador urbano creando nodos de visibilidad en áreas alejadas y de
+          baja saturación, redirigiendo de esta manera artificialmente los flujos turísticos para
+          poder aliviar el colapso de su propia interfaz en zonas como el centro histórico. De esta
+          manera el territorio físico y turístico de la ciudad queda supeditado a la imposición visual
+          de un software privado.
+        </p>
+        <p>
+          Además, es causante de condenar algorítmicamente a aquellos recursos que se
+          localizan demasiado cerca del nodo de principal atención turística, siendo su visibilidad
+          digital absorbida por los grandes hitos de la ciudad. Así, los comercios de clase media
+          que carecen de un capital digital enorme desaparecen del mapa orgánico, provocando
+          un fenómeno conocido como gentrificación digital (Lingel, 2021), por el que negocios de
+          calidad media o emergentes no optan a competir orgánicamente en Google Maps.
+        </p>
+        <p>
+          Devalúa por completo a las plataformas de tipo eWOM, basadas en la evaluación
+          reputacional, confirmando de esta manera la ruptura entre el mérito (consenso social) y
+          visibilidad. El algoritmo actúa invalidando la opinión de los usuarios, quitándole a la
+          reputación orgánica construida durante años su valor de actuar como un anclaje para la
+          visibilidad, una realidad demostrada por la presión digital que soportan los recursos
+          situados en los primeros puestos del ranking.
+        </p>
+        <p>
+          Estos comportamientos tienen una función conjunta clara: generar en los recursos la
+          necesidad de visibilidad en su algoritmo a través de la inversión publicitaria. Obliga así
+          a los recursos con una baja tracción digital a pagar un peaje obligatorio para poder
+          sobrevivir en el ecosistema que el algoritmo ha creado, generando consecuencias como
+          una profunda desinformación en el turista (ya que este asume que el buscador le
+          recomendará los recursos más relevantes o excelentes) y un escaparate digital muy
+          poco fiel a la realidad de la ciudad.
+        </p>
+        <p>
+          Google Maps actúa generando una ciudad digital editada, donde la misma plataforma
+          arrebata la identidad del destino y castiga la excelencia con la finalidad última de
+          monetizar el espacio visual para su propio beneficio.
+        </p>
+      </section>
+
+      <section class="chapter" id="capitulo-8">
+        <p class="chapter-kicker">Capítulo 08</p>
+        <h2>Conclusiones</h2>
+        <p class="lead">
+          El objetivo general planteado al inicio de esta investigación ha sido analizar
+          cuantitativamente el impacto algorítmico de Google Maps (utilizando TripAdvisor como
+          marco de calidad y referencia) sobre la actividad turística de la ciudad de Sevilla, con la
+          premisa final de traducir estas dinámicas algorítmicas a términos espaciales, monetarios
+          y sociales. Comprendiendo de esta manera cómo las infraestructuras digitales operan,
+          deciden y reconfiguran el destino turístico urbano en un mundo donde internet forma
+          parte del día a día.
+        </p>
+        <p>
+          Tras el análisis de los datos extraídos sobre la muestra, cotejados con los dieciocho
+          nodos de referencia y trabajados a partir de las once variables formuladas, los
+          resultados obtenidos confirman que la transformación digital del sector turístico ha
+          trascendido la mera asistencia tecnológica para convertirse en una especie de
+          mecanismo de alteración urbana. La ciudad de Sevilla se ha convertido en un espacio
+          turístico híbrido (de Souza e Silva, 2006), en el que el territorio físico ha perdido su
+          autonomía para ser un subordinado de la gobernanza del nivel digital.
+        </p>
+
+        <h3 id="impactos-espaciales">8.1 Impactos espaciales</h3>
+        <p>
+          Los datos muestran la existencia de una profunda alteración de la geografía física de la
+          ciudad de Sevilla producida por la influencia de los algoritmos eWOM y LBS, de manera
+          que el análisis de la visibilidad algorítmica frente a la proximidad de los recursos al Punto
+          0 (La Giralda) demuestra que Google Maps ha dejado de ser un simple mapa
+          representativo para convertirse en un planificador urbanístico opaco que actúa bajo
+          intereses corporativos privados. El concepto urbanismo de plataformas (Barns, 2020)
+          explica este fenómeno, donde el algoritmo impone sus propias reglas espaciales que no
+          se corresponden con el plano urbanístico del ayuntamiento, ni con la distribución real y
+          orgánica de la oferta.
+        </p>
+        <p>
+          Además, se evidencia que el algoritmo no es capaz de gestionar la saturación física del
+          centro histórico de la ciudad: la concentración de recursos turísticos en el entorno del
+          Punto 0 de la investigación provoca un claro colapso en la interfaz visual de las
+          búsquedas a través de dispositivos móviles, y, ante ese problema, Google Maps borra
+          literalmente del mapa a la inmensa mayoría de recursos para conceder un oligopolio de
+          presencia visual a unos pocos hitos patrimoniales. Esta acción genera un cinturón de
+          exclusión digital en los primeros quinientos metros alrededor del Punto 0 para todos los
+          recursos medianos y pequeños, soportando así toda la presión de la actividad turística
+          (ruido, problemas logísticos, altos precios sobre el alquiler, etc.) pero siendo invisibles
+          para el turista que basa su toma de decisiones en las consultas a través de su dispositivo
+          móvil.
+        </p>
+        <p>
+          Como mecanismo de compensación, la cartografía resultante presenta una estrategia
+          de descentralización artificial y forzosa: para evitar la carga visual del centro histórico,
+          el sistema ofrece grandes cuotas de visibilidad a recursos turísticos periféricos y/o
+          asilados que, por sí solos, no cuentan con la masa crítica orgánica para conseguir atraer
+          a grandes masas de turistas. Google Maps actúa creando nodos turísticos
+          descentralizados alterando los flujos peatonales y de transporte, redirigiendo así a miles
+          de turistas hacia zonas de la ciudad que no están física ni logísticamente preparadas ni
+          planteadas para asumir dicha carga turística, simplemente porque el algoritmo necesita
+          repartir el tráfico de sus servidores.
+        </p>
+        <p>
+          El impacto espacial de la acción algorítmica se resume en una expropiación del territorio,
+          donde la ciudad experimenta el fenómeno Code/Space (Kitchin y Dodge, 2011): un
+          entorno en el que, si el software falla o decide omitir una zona, ese espacio físico pierde
+          inmediatamente y por completo su función turística y comercial. Las fronteras de la ciudad
+          ahora son marcadas por los límites de renderizado de un código privado que ejerce el
+          control absoluto sobre qué recursos existen y cuáles desaparecen para el turista.
+        </p>
+
+        <h3 id="impactos-economicos">8.2 Impactos económicos</h3>
+        <p>
+          El impacto monetario y económico del algoritmo desconfigura por completo el
+          ecosistema de libre competencia de mercado turístico de la ciudad de Sevilla. Al cruzar
+          el capital reputacional digital consolidado de los recursos con su nivel de presencia
+          algorítmica en diferentes patrones de búsqueda, se demuestra matemáticamente que
+          tanto el mérito como la rentabilidad han sido desvinculados por el intermediario digital
+          (Google Maps) dando lugar al capitalismo de plataformas (Srnicek, 2017).
+        </p>
+        <p>
+          Uno de los descubrimientos más destacables de esta investigación es la cuantificación
+          de los llamados recursos Invisibles: decenas de atracciones turísticas, restaurantes,
+          hoteles y apartamentos que poseen la máxima excelencia orgánica en la ciudad (a
+          través de hechos como el posicionamiento en el Top 30 de los rankings de calidad de
+          plataformas eWOM como TripAdvisor) desaparecen de la interfaz de Google Maps por
+          completo. La plataforma genera un cuello de botella muy restrictivo que aplica una gran
+          presión sobre muchos recursos de la ciudad, minimizando así ingresos por actividad
+          turística para estos casos. En la actualidad, donde el turista decide dónde comerá o qué
+          visitará después mediante búsquedas inmediatas tipo “cerca de mí”, no aparecer en los
+          Local Packs (tríada de resultados destacados de Google) o en los siete primeros
+          resultados de Google Maps significa, a efectos prácticos, no recibir tráfico turístico
+          consistente, perdiendo ingresos a largo plazo en favor de competidores que gozan de
+          un favoritismo de la interfaz.
+        </p>
+        <p>
+          La existencia de este cuello de botella y la invisibilización de la calidad real no son
+          fenómenos producidos por la imperfección del código, sino que es el método que utiliza
+          para fomentar su estrategia de monetización (el modelo Pay-to-Play). Los anuncios son
+          el único camino a corto y medio plazo que permite sortear las reglas y el comportamiento
+          del algoritmo a cambio de un pago económico directo. Los datos de la investigación
+          confirman que negocios con un capital reputacional residual, con bajas notas y sin
+          demanda orgánica demostrable, pueden comprar y conquistar la cima de la visibilidad
+          digital en el mapa de la ciudad de Sevilla.
+        </p>
+        <p>
+          Estos impactos nos llevan a la desaparición de la clase media comercial, donde las
+          ventajas competitivas no se construyen mejorando el servicio al cliente o la calidad del
+          producto, sino acumulando interacciones digitales o comprando espacios publicitarios
+          de manera compulsiva. Para los pequeños y medianos recursos de la ciudad, la
+          inversión en Google Maps ha dejado de ser una estrategia de marketing opcional para
+          convertirse en un impuesto tecnológico obligatorio, un peaje que deben pagar
+          simplemente para mantener el derecho a existir digitalmente en su propio entorno
+          urbano. Un modelo que drena constantemente el capital monetario generado por el
+          turismo en la ciudad, derivando así grandes porcentajes de la rentabilidad local hacia
+          los algoritmos LBS, encareciendo costes operativos de restaurantes y alojamientos y
+          dando lugar a un sobrecoste en el precio final que acaba pagando el consumidor.
+        </p>
+
+        <h3 id="impactos-sociales">8.3 Impactos sociales</h3>
+        <p>
+          El impacto sociológico de la gobernanza algorítmica actúa sobre el turista que visita la
+          ciudad y sobre la comunidad local que reside en ella. Los datos de dispersión y
+          dominancia entre plataformas demuestran que, bajo la premisa de facilitar la
+          navegación, los sistemas LBS actúan secuestrando la voluntad del consumidor y
+          operando bajo una falsa promesa de objetividad (Gillespie, 2014).
+        </p>
+        <p>
+          Desde la perspectiva del turista, la consecuencia social principal es la manipulación de
+          su experiencia de viaje: asume que la interfaz de Google Maps en su dispositivo móvil
+          le proporciona resultados basados en méritos de forma neutral, pero, al llegar a la
+          ciudad, es introducido en un entorno sesgado. El algoritmo devalúa la herramienta del
+          consenso social (opiniones y reseñas de los usuarios) sobre la inmediatez y proximidad.
+          Prioriza así resultados patrocinados de recursos (con independencia de su capital
+          reputacional) que han pagado por su visibilidad, ocultando la verdadera excelencia local
+          por problemas de saturación de su propia interfaz. Google Maps induce al turista a
+          consumir una oferta de menor calidad para mantener vivo su sistema de monetización,
+          dejando reducida la experiencia del viaje a la navegación a través de un catálogo de
+          ubicaciones que son subastadas.
+        </p>
+        <p>
+          Por otro lado, la comunidad local sufre consecuencias directas de la generación de
+          burbujas turísticas (Judd, 1999). El algoritmo tiende a retener al turista digital en zonas
+          próximas a la que se encuentra, canalizando así flujos turísticos hacia los mismos
+          puntos que aparecen en los Local Packs. Es una dinámica que anula el contacto natural
+          del turista con la realidad de la comunidad local, y, que concentra exponencialmente el
+          fenómeno del sobreturismo en zonas muy específicas. Los residentes de estos nodos
+          de saturación sufren una pérdida de calidad de vida, derivada de un aumento de
+          contaminación acústica y visual, así como de la sustitución del comercio tradicional por
+          negocios orientados exclusivamente a la actividad turística. Todo ello ocurre mientras
+          calles y zonas cercanas permanecen vacías porque el sistema digital ha decidido no
+          mostrarlas o no recomendarlas como la ruta óptima, fomentando así un modelo de
+          segregación socio-espacial que acaba fracturando la convivencia ciudadana.
+        </p>
+        <p>
+          La capacidad de los ciudadanos de Sevilla y de las instituciones públicas para decidir
+          qué modelo turístico desean, cómo se distribuye la riqueza que este genera, y cómo se
+          protege el patrimonio frente a fenómenos como la masificación, ha sido neutralizada y
+          trasferida a grandes empresas extranjeras que operan bajo sus intereses propios.
+        </p>
+
+        <h3 id="reto-destinos-inteligentes">8.4 El reto para los destinos turísticos inteligentes</h3>
+        <p>
+          Como conclusión final, los resultados de esta investigación plantean una advertencia
+          concreta para la planificación estratégica de la actividad turística: el paradigma hacia el
+          que avanzan modelos urbanos como el de la ciudad de Sevilla bajo el concepto de
+          Destinos Turísticos Inteligentes (DTI) no puede verse limitado a instalar sensores de
+          flujo físico o redes wifi e ignorar la infraestructura digital privada (que condiciona de
+          manera directa el comportamiento masivo turístico).
+        </p>
+        <p>
+          Las políticas tradicionales de ordenación turística (ej. prohibición de licencias en zonas
+          saturadas, peatonalización de centros históricos, etc.) son realmente medidas paliativas
+          que a menudo no funcionan ya que actúan sin tener en cuenta la gobernanza
+          algorítmica. No es posible gobernar la carga turística del espacio físico de una ciudad si
+          no se legisla e interviene sobre los algoritmos que definen el nivel digital de dicho lugar.
+        </p>
+        <p>
+          El principal conflicto urbano del turismo en el siglo XXI no se disputa exclusivamente en
+          el plano físico del territorio, sino que engloba a todos aquellos agentes digitales que
+          consiguen reorganizarlo e influir sobre las decisiones del turista con fines e intereses
+          privados. Conseguir identificar y medir el fenómeno del turismo de algoritmos no es tan
+          solo un ejercicio estadístico, sino el primer paso indispensable y necesario para que los
+          destinos urbanos recuperen el control sobre su propia identidad, aseguren la
+          supervivencia justa de su comercio local, y garanticen un equilibrio social sostenible
+          ahora y en el futuro próximo.
+        </p>
+      </section>
+
+      <section class="chapter" id="bibliografia">
+        <p class="chapter-kicker">Referencias</p>
+        <h2>Bibliografía</h2>
+        <ol class="bibliography">
+          <li>Ashworth, G. J., &amp; Tunbridge, J. E. (1990). <span class="ref-title">The tourist-historic city</span>. Belhaven Press.</li>
+          <li>Barns, S. (2020). <span class="ref-title">Platform urbanism: Negotiating platform ecosystems in connected cities</span>. Springer Nature. <a href="https://doi.org/10.1007/978-981-32-9725-8" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/978-981-32-9725-8</a></li>
+          <li>Booking.com. (2024). <span class="ref-title">Travel Predictions 2024: The ultimate guide to the future of travel</span>. <a href="https://partner.booking.com/en-us/click-magazine/trends-insights/2024-travel-predictions" target="_blank" rel="noopener noreferrer">https://partner.booking.com/en-us/click-magazine/trends-insights/2024-travel-predictions</a></li>
+          <li>Buhalis, D., &amp; Amaranggana, A. (2015). Smart tourism destinations enhancing tourism experience through personalisation of services. In I. Tussyadiah &amp; A. Inversini (Eds.), <span class="ref-title">Information and communication technologies in tourism 2015</span> (pp. 377–389). Springer, Cham. <a href="https://doi.org/10.1007/978-3-319-14343-9_28" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/978-3-319-14343-9_28</a></li>
+          <li>CaixaBank Research. (2025). <span class="ref-title">El sector turístico español: sin signos de agotamiento cíclico</span>. CaixaBank Research. <a href="https://www.caixabankresearch.com/es/informes-sectoriales/turismo" target="_blank" rel="noopener noreferrer">https://www.caixabankresearch.com/es/informes-sectoriales/turismo</a></li>
+          <li>Cialdini, R. B. (1984). <span class="ref-title">Influence: The psychology of persuasion</span>. William Morrow &amp; Company.</li>
+          <li>Cochran, W. G. (1977). <span class="ref-title">Sampling techniques</span> (3rd ed.). John Wiley &amp; Sons.</li>
+          <li>Craswell, N., Zoeter, O., Taylor, M., &amp; Ramsey, B. (2008). An experimental comparison of click position-bias models. In <span class="ref-title">Proceedings of the 2008 International Conference on Web Search and Data Mining</span> (pp. 87–94). ACM. <a href="https://doi.org/10.1145/1341531.1341545" target="_blank" rel="noopener noreferrer">https://doi.org/10.1145/1341531.1341545</a></li>
+          <li>de Souza e Silva, A. (2006). From cyber to hybrid: Mobile technologies as interfaces of hybrid spaces. <span class="ref-title">Space and Culture, 9</span>(3), 261–278. <a href="https://doi.org/10.1177/1206331206289022" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/1206331206289022</a></li>
+          <li>Filieri, R., Hofacker, C. F., &amp; Alguezaui, S. (2021). What makes information online helpful? A longitudinal study of online reviews. <span class="ref-title">Journal of Business Research, 132</span>, 706–715. <a href="https://doi.org/10.1016/j.jbusres.2021.04.058" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.jbusres.2021.04.058</a></li>
+          <li>Filieri, R., &amp; McLeay, F. (2014). E-WOM and accommodation: An analysis of the factors that influence travelers' adoption of information from online reviews. <span class="ref-title">Journal of Travel Research, 53</span>(1), 44–57. <a href="https://doi.org/10.1177/0047287513508264" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/0047287513508264</a></li>
+          <li>Frith, J. (2015). <span class="ref-title">Smartphones as locative media</span>. Polity Press.</li>
+          <li>Gillespie, T. (2014). The relevance of algorithms. In T. Gillespie, P. J. Boczkowski, &amp; K. A. Foot (Eds.), <span class="ref-title">Media technologies: Essays on communication, materiality, and society</span> (pp. 167–194). MIT Press. <a href="https://doi.org/10.7551/mitpress/9780262525374.003.0009" target="_blank" rel="noopener noreferrer">https://doi.org/10.7551/mitpress/9780262525374.003.0009</a></li>
+          <li>Google. (s. f.). <span class="ref-title">How local ranking works</span>. Google Business Profile Help. <a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener noreferrer">https://support.google.com/business/answer/7091</a></li>
+          <li>Gössling, S. (2021). Tourism, technology and ICT: A critical review of affordances and concessions. <span class="ref-title">Journal of Sustainable Tourism, 29</span>(5), 733–750. <a href="https://doi.org/10.1080/09669582.2020.1734603" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/09669582.2020.1734603</a></li>
+          <li>Graham, S., &amp; Marvin, S. (2001). <span class="ref-title">Splintering urbanism: Networked infrastructures, technological mobilities and the urban condition</span>. Routledge.</li>
+          <li>Gretzel, U., Yoo, K. H., &amp; Purifoy, M. (2008). <span class="ref-title">Online travel review study: Role and impact of online travel reviews</span>. Texas A&amp;M University.</li>
+          <li>Ivars-Baidal, J. A., Celdrán-Bernabeu, M. A., Mazón, J. N., &amp; Perles-Ribes, J. F. (2019). Smart destinations and the evolution of ICTs: A new scenario for destination management? <span class="ref-title">Current Issues in Tourism, 22</span>(13), 1581–1600. <a href="https://doi.org/10.1080/13683500.2017.1388808" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/13683500.2017.1388808</a></li>
+          <li>Judd, D. R. (1999). Constructing the tourist bubble. In D. R. Judd &amp; S. S. Fainstein (Eds.), <span class="ref-title">The tourist city</span> (pp. 35–53). Yale University Press.</li>
+          <li>Kitchin, R., &amp; Dodge, M. (2011). <span class="ref-title">Code/space: Software and everyday life</span>. MIT Press. <a href="https://doi.org/10.7551/mitpress/9780262042482.001.0001" target="_blank" rel="noopener noreferrer">https://doi.org/10.7551/mitpress/9780262042482.001.0001</a></li>
+          <li>Lewandowski, D. (2015). Evaluating the retrieval effectiveness of Web search engines using a representative query sample. <span class="ref-title">Journal of the Association for Information Science and Technology, 66</span>(8), 1763–1775. <a href="https://doi.org/10.1002/asi.23304" target="_blank" rel="noopener noreferrer">https://doi.org/10.1002/asi.23304</a></li>
+          <li>Lingel, J. (2021). <span class="ref-title">The gentrification of the internet: How to reclaim our digital freedom</span>. University of California Press. <a href="https://www.ucpress.edu/book/9780520344907/the-gentrification-of-the-internet" target="_blank" rel="noopener noreferrer">https://www.ucpress.edu/book/9780520344907/the-gentrification-of-the-internet</a></li>
+          <li>Matlin, M. W., &amp; Stang, D. J. (1978). <span class="ref-title">The Pollyanna principle: Selectivity in language, memory, and thought</span>. Schenkman Publishing Company.</li>
+          <li>Merton, R. K. (1968). The Matthew effect in science: The reward and communication systems of science are considered. <span class="ref-title">Science, 159</span>(3810), 56–63. <a href="https://doi.org/10.1126/science.159.3810.56" target="_blank" rel="noopener noreferrer">https://doi.org/10.1126/science.159.3810.56</a></li>
+          <li>Milano, C., Novelli, M., &amp; Cheer, J. M. (2019). Overtourism and tourismphobia: A journey through four decades of tourism development, planning and local concerns. <span class="ref-title">Tourism Planning &amp; Development, 16</span>(4), 353–357. <a href="https://doi.org/10.1080/21568316.2019.1599604" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/21568316.2019.1599604</a></li>
+          <li>Organización Mundial del Turismo. (1998). <span class="ref-title">Introducción al turismo</span>. Madrid: Organización Mundial del Turismo.</li>
+          <li>O'Sullivan, D., &amp; Unwin, D. J. (2010). <span class="ref-title">Geographic information analysis</span> (2nd ed.). John Wiley &amp; Sons.</li>
+          <li>Pasquale, F. (2015). <span class="ref-title">The black box society: The secret algorithms that control money and information</span>. Harvard University Press.</li>
+          <li>Plantin, J. C., Lagoze, C., Edwards, P. N., &amp; Sandvig, C. (2018). Infrastructure studies meet platform studies in the age of Google and Facebook. <span class="ref-title">New Media &amp; Society, 20</span>(1), 293–310. <a href="https://doi.org/10.1177/1461444816661553" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/1461444816661553</a></li>
+          <li>Riehmann, P., Hanfler, M., &amp; Froehlich, B. (2005). Interactive Sankey diagrams. In <span class="ref-title">IEEE Symposium on Information Visualization, 2005. INFOVIS 2005</span> (pp. 233–240). IEEE. <a href="https://doi.org/10.1109/INFVIS.2005.1532152" target="_blank" rel="noopener noreferrer">https://doi.org/10.1109/INFVIS.2005.1532152</a></li>
+          <li>Sadowski, J. (2020). The internet of landlords: Digital platforms and new mechanisms of rentier capitalism. <span class="ref-title">Antipode, 52</span>(2), 562–580. <a href="https://doi.org/10.1111/anti.12595" target="_blank" rel="noopener noreferrer">https://doi.org/10.1111/anti.12595</a></li>
+          <li>Shelley, P. B. (1840). <span class="ref-title">A Defence of Poetry and Other Essays</span>. Edward Moxon.</li>
+          <li>Srnicek, N. (2017). <span class="ref-title">Platform capitalism</span>. John Wiley &amp; Sons.</li>
+          <li>Tussyadiah, I. P., &amp; Fesenmaier, D. R. (2009). Mediating tourist experiences: Access to places via shared videos. <span class="ref-title">Annals of Tourism Research, 36</span>(1), 24–40. <a href="https://doi.org/10.1016/j.annals.2008.10.001" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.annals.2008.10.001</a></li>
+          <li>van der Graaf, S. (2022). <span class="ref-title">Platform urbanism and the governance of cities</span>. Palgrave Macmillan. <a href="https://doi.org/10.1007/978-3-030-98421-2" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/978-3-030-98421-2</a></li>
+          <li>Van Dijck, J. (2014). Datafication, dataism and dataveillance: Big Data between scientific paradigm and ideology. <span class="ref-title">Surveillance &amp; Society, 12</span>(2), 197–208. <a href="https://doi.org/10.24908/ss.v12i2.4738" target="_blank" rel="noopener noreferrer">https://doi.org/10.24908/ss.v12i2.4738</a></li>
+          <li>Van Dijck, J., Poell, T., &amp; de Waal, M. (2018). <span class="ref-title">The platform society: Public values in a connective world</span>. Oxford University Press. <a href="https://doi.org/10.1093/oso/9780190889760.001.0001" target="_blank" rel="noopener noreferrer">https://doi.org/10.1093/oso/9780190889760.001.0001</a></li>
+          <li>Zook, M. A., &amp; Graham, M. (2007). Mapping DigiPlace: Geocoded Internet data and the representation of place. <span class="ref-title">Environment and Planning B: Planning and Design, 34</span>(3), 466–482. <a href="https://doi.org/10.1068/b3311" target="_blank" rel="noopener noreferrer">https://doi.org/10.1068/b3311</a></li>
+        </ol>
+      </section>
+
+      <section class="chapter" id="anexos">
+        <p class="chapter-kicker">Material complementario</p>
+        <h2>Anexos</h2>
+        <p>
+          A causa de un elevado volumen, los anexos se han recopilado en un repositorio externo
+          para facilitar su consulta. El material correspondiente puede ser consultado en el
+          siguiente enlace:
+        </p>
+        <div class="annex-box">
+          <p>Repositorio externo de anexos del TFG</p>
+          <a class="btn btn-primary" href="https://drive.google.com/drive/folders/1BwKDeB2-gII2TfyC_jS9XcjK3M6j4PgN?usp=drive_link" target="_blank" rel="noopener noreferrer">
+            Abrir anexos en Google Drive ↗
+          </a>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Volver arriba">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M12 19V5M6 11l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="../../index.html">
+            <span class="brand-mark" aria-hidden="true">AR</span>
+            <span class="brand-text">
+              <span>Alejandro Ruiz Mora</span>
+              <span>Portafolio · Turismo &amp; algoritmos</span>
+            </span>
+          </a>
+          <p>
+            Trabajo Fin de Grado en Turismo. <br>
+            Facultad de Turismo y Finanzas,
+            Universidad de Sevilla.
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Enlaces del pie">
+          <a href="../../index.html">Portafolio</a>
+          <a href="index.html">Proyecto</a>
+          <a href="app.html">App web</a>
+          <a href="../../assets/docs/RUIZ_MORA_A-3-55.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Alejandro Ruiz Mora</span>
+        <span>TFG · Universidad de Sevilla</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>
