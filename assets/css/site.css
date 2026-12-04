@@ -585,6 +585,11 @@ p,
   filter: saturate(0.9) contrast(1.02);
 }
 
+/* Imagen clicable que lleva a la app */
+.hero-art-link {
+  display: block;
+}
+
 .hero-art-badge {
   position: absolute;
   right: 18px;
@@ -610,6 +615,64 @@ p,
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink-faint);
+}
+
+/* Apartado con fondo diferente (mantiene tipografía y estilo de letra).
+   Azul oscuro propio del portafolio (--navy), mismo patrón que .research-hero/.option-app:
+   solo se aclara el color de texto para conservar el contraste; no cambia tipografía. */
+.section-alt {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.section-alt h1,
+.section-alt h2,
+.section-alt h3,
+.section-alt h4,
+.section-alt h5 {
+  color: var(--white);
+}
+
+.section-alt .hero h1 em {
+  color: var(--coral-light);
+}
+
+.section-alt .eyebrow {
+  color: #9fb6c8; /* mismo tono que .eyebrow-light del sitio */
+}
+
+.section-alt .eyebrow::before {
+  background: currentColor;
+}
+
+.section-alt .hero-subtitle {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.section-alt .btn-primary {
+  background: var(--white);
+  color: var(--navy);
+}
+
+.section-alt .btn-primary:hover {
+  background: var(--coral);
+  color: var(--white);
+}
+
+/* La palabra del distintivo en negro sobre su fondo blanco */
+.section-alt .hero-art-badge {
+  color: var(--ink);
+}
+
+/* Invertir izquierda/derecha: imagen a la izquierda, texto a la derecha (solo a dos columnas). */
+@media (min-width: 861px) {
+  .section-alt .hero .hero-art {
+    order: 1;
+  }
+
+  .section-alt .hero .hero-copy {
+    order: 2;
+  }
 }
 
 /* =========================================================
