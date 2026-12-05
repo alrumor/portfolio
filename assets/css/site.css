@@ -1,5 +1,5 @@
-/* =========================================================
-   Turismo de Algoritmos — Portafolio de Alejandro Ruiz Mora
+﻿/* =========================================================
+   Turismo de Algoritmos â€” Portafolio de Alejandro Ruiz Mora
    Hoja de estilos principal
    ========================================================= */
 
@@ -44,6 +44,9 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--topbar-height) + 28px);
+  /* Escala base fija al 110%; sin pellizco. */
+  zoom: 1.1;
+  touch-action: pan-x pan-y;
 }
 
 body {
@@ -115,7 +118,7 @@ button {
 }
 
 /* =========================================================
-   Tipografía y utilidades
+   TipografÃ­a y utilidades
    ========================================================= */
 
 h1,
@@ -154,7 +157,7 @@ p,
   -webkit-hyphens: auto;
 }
 
-/* La interfaz y los bloques centrados conservan su alineación propia. */
+/* La interfaz y los bloques centrados conservan su alineaciÃ³n propia. */
 .app-loader p,
 .flourish-placeholder p,
 .flourish-placeholder,
@@ -348,13 +351,54 @@ p,
   justify-content: space-between;
   gap: 24px;
   min-height: var(--topbar-height);
-  padding: 0 max(24px, calc((100vw - var(--max-width)) / 2));
+  padding: 0 max(24px, calc((100% - var(--max-width)) / 2));
   border-bottom: 1px solid transparent;
   background: rgba(238, 241, 243, 0.86);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   transition: border-color 0.25s ease, background-color 0.25s ease,
     box-shadow 0.25s ease;
+}
+
+.topbar-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.page-home.home-portfolio .topbar-social {
+  order: 3;
+  margin-left: auto;
+  margin-right: 0;
+}
+
+.page-home.home-portfolio .topnav {
+  margin-left: 0;
+}
+
+.topbar-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  color: var(--ink-soft);
+  text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.topbar-social-link:hover {
+  color: var(--navy);
+  background: rgba(23, 24, 26, 0.06);
+}
+
+.topbar-social-link svg,
+.topbar-social-link img {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
 }
 
 .topbar.is-scrolled {
@@ -385,9 +429,9 @@ p,
   background: var(--navy);
   color: var(--paper);
   font-family: var(--font-display);
-  font-size: 0.92rem;
+  font-size: 0.78rem;
   font-weight: 600;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.02em;
 }
 
 .brand-text {
@@ -585,6 +629,55 @@ p,
   filter: saturate(0.9) contrast(1.02);
 }
 
+/* Slider del proyecto 1 dentro del marco existente. */
+.hero-slider {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 4.6;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.hero-slider .hero-slider-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  animation: hero-slider-slide 12s ease-in-out infinite;
+  will-change: transform;
+}
+
+.hero-slider .hero-slider-image {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  min-width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  flex: 0 0 100%;
+}
+
+@keyframes hero-slider-slide {
+  0%,
+  25% {
+    transform: translateX(0);
+  }
+
+  33.333%,
+  58.333% {
+    transform: translateX(-100%);
+  }
+
+  66.667%,
+  91.667% {
+    transform: translateX(-200%);
+  }
+
+  100% {
+    transform: translateX(-300%);
+  }
+}
+
 /* Imagen clicable que lleva a la app */
 .hero-art-link {
   display: block;
@@ -617,7 +710,7 @@ p,
   color: var(--ink-faint);
 }
 
-/* Fondos de la portada: retícula, curvas de nivel y unión entre apartados. */
+/* Fondos de la portada: retÃ­cula, curvas de nivel y uniÃ³n entre apartados. */
 .section-intro,
 .section-alt {
   position: relative;
@@ -651,9 +744,32 @@ p,
 .section-alt::before {
   content: "";
   position: absolute;
-  inset: 0;
+  inset: -160px;
   z-index: 0;
   pointer-events: none;
+}
+
+.section-intro::before,
+.section-alt::before,
+.section-alt::after {
+  transform: translate3d(var(--home-drift-x, 0px), var(--home-drift-y, 0px), 0)
+    scale(var(--home-drift-scale, 1))
+    rotate(var(--home-drift-rotate, 0deg));
+  transition: transform 0.32s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: transform, translate;
+  /* Movimiento base cuando está estático + capa ligada al scroll. */
+  animation: home-idle-drift 12s ease-in-out infinite;
+}
+
+@keyframes home-idle-drift {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 32px -24px;
+  }
 }
 
 .section-intro::before {
@@ -675,23 +791,70 @@ p,
   bottom: 0;
   left: 0;
   z-index: 0;
-  height: clamp(420px, 58vh, 560px);
+  height: clamp(560px, 72vh, 720px);
   pointer-events: none;
   background: linear-gradient(
     180deg,
     rgba(233, 238, 241, 0) 0%,
-    rgba(233, 238, 241, 0.35) 8%,
-    rgba(233, 238, 241, 0.72) 17%,
-    rgba(226, 234, 238, 0.96) 28%,
-    #d7e1e6 40%,
-    #c4d3da 52%,
-    #adc2cb 63%,
-    #92acb7 73%,
-    #73909e 82%,
-    #5f7e8e 88%,
-    #4d6b7b 94%,
+    rgba(233, 238, 241, 0.5) 8%,
+    rgba(228, 236, 240, 0.92) 17%,
+    #e2eaee 26%,
+    #d7e1e6 34%,
+    #c4d3da 40%,
+    #adc2cb 47%,
+    #96b0bb 56%,
+    #84a0ac 65%,
+    #73909e 74%,
+    #5f7e8e 83%,
+    #4d6b7b 92%,
     #3d5969 100%
   );
+}
+
+/* El mismo fondo del index en proyecto e investigación, sin añadir la unión azul. */
+.page-project .section-intro::after,
+.page-research .section-intro::after {
+  display: none;
+}
+
+/* Investigación: fondo full-screen + header incluido sin romper sticky ni grid. */
+.page-research {
+  overflow-x: hidden;
+}
+
+.page-research .section-intro {
+  width: 100%;
+  margin-top: calc(-1 * var(--topbar-height));
+  padding-top: var(--topbar-height);
+  overflow: visible;
+}
+
+.page-research .section-intro::before {
+  z-index: 0;
+  inset: -160px -160px 0 -160px;
+  transform: none !important;
+  translate: none !important;
+  scale: none !important;
+  animation: none !important;
+}
+
+.page-research .site-footer {
+  margin-bottom: 0;
+  padding: 48px 0 32px;
+}
+
+.page-research .section-intro > .research-layout {
+  position: relative;
+  z-index: 1;
+}
+
+/* Igual que en el index: la cabecera se apoya sobre el mismo fondo. */
+.page-project .topbar:not(.is-scrolled),
+.page-research .topbar:not(.is-scrolled) {
+  border-bottom-color: transparent;
+  background-color: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
 }
 
 .section-intro .hero {
@@ -699,46 +862,138 @@ p,
   padding-bottom: clamp(340px, 44vh, 430px);
 }
 
-/* Apartado con fondo diferente (mantiene tipografía y estilo de letra).
-   Azul del portafolio (--navy) que continúa el degradado del bloque anterior:
-   solo se aclara el color de texto para conservar el contraste; no cambia tipografía. */
+/* Apartado con fondo diferente (mantiene tipografÃ­a y estilo de letra).
+   Azul del portafolio (--navy) que continÃºa el degradado del bloque anterior:
+   solo se aclara el color de texto para conservar el contraste; no cambia tipografÃ­a. */
 .section-alt {
-  background-color: #3d5969;
+  background-color: #172432;
   background-image:
-    radial-gradient(ellipse 46% 52% at 9% 40%, rgba(156, 59, 46, 0.18), transparent 68%),
+    radial-gradient(ellipse 44% 44% at 9% 48%, rgba(156, 59, 46, 0.18), transparent 68%),
     radial-gradient(ellipse 54% 58% at 93% 78%, rgba(31, 78, 121, 0.35), transparent 72%),
-    radial-gradient(rgba(255, 255, 255, 0.085) 1px, transparent 1.3px),
-    linear-gradient(180deg, #3d5969 0%, #334d5d 9%, #2a4353 22%, #243b4a 38%, #1f3342 56%, #1b2a3a 76%, #172432 100%);
-  background-size: auto, auto, 26px 26px, auto;
+    linear-gradient(180deg, #3d5969 0%, #334b5a 5%, #2b404f 10%, #263948 15%, #223342 20%, #1f2f3e 25%, #1d2c3a 30%, #1a2837 40%, #182634 55%, #182533 70%, #172432 85%, #172432 100%);
   color: var(--white);
 }
 
 .section-alt::before {
+  inset: -160px;
   background-image:
     repeating-radial-gradient(ellipse 108% 92% at 15% 28%, transparent 0 64px, rgba(255, 255, 255, 0.06) 64px 65px),
     linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
   background-size: auto, 84px 84px, 84px 84px;
-  -webkit-mask-image: radial-gradient(ellipse 60% 72% at 20% 36%, #000 6%, transparent 76%);
-  mask-image: radial-gradient(ellipse 60% 72% at 20% 36%, #000 6%, transparent 76%);
+  -webkit-mask-image: radial-gradient(ellipse 62% 58% at 20% 68%, #000 0%, rgba(0, 0, 0, 0.9) 40%, transparent 78%);
+  mask-image: radial-gradient(ellipse 62% 58% at 20% 68%, #000 0%, rgba(0, 0, 0, 0.9) 40%, transparent 78%);
 }
 
-/* Entrada del segundo fondo: arranca en el mismo tono con el que termina la unión. */
+/* La trama de puntos entra de forma progresiva desde la uniÃ³n. */
 .section-alt::after {
   content: "";
   position: absolute;
-  top: 0;
-  right: 0;
-  left: 0;
+  inset: -160px;
   z-index: 0;
-  height: clamp(120px, 16vh, 180px);
   pointer-events: none;
-  background: linear-gradient(
-    180deg,
-    #3d5969 0%,
-    rgba(61, 89, 105, 0.8) 30%,
-    rgba(61, 89, 105, 0) 100%
-  );
+  background-image: radial-gradient(rgba(255, 255, 255, 0.085) 1px, transparent 1.3px);
+  background-size: 26px 26px;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, rgba(0, 0, 0, 0.35) 70px, #000 190px, #000 100%);
+  mask-image: linear-gradient(180deg, transparent 0, rgba(0, 0, 0, 0.35) 70px, #000 190px, #000 100%);
+}
+
+/* Indicador de scroll en el hueco entre proyectos. */
+.scroll-hint {
+  position: absolute;
+  /* Centrado en el hueco entre los dos proyectos, ligeramente por debajo del punto medio. */
+  bottom: calc(clamp(170px, 22vh, 215px) - 100px);
+  left: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--navy);
+  cursor: pointer;
+  opacity: 1;
+  transform: translateX(-50%);
+  transition: opacity 0.25s ease, color 0.2s ease;
+}
+
+.scroll-hint:hover {
+  color: var(--ink);
+}
+
+.scroll-hint:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 3px;
+  border-radius: 999px;
+}
+
+/* LÃ­neas onduladas a los lados de la flecha que se difuminan hacia los extremos. */
+/* Línea recta en los extremos + ondulación hacia el centro, dos capas por lado. */
+.scroll-hint::before,
+.scroll-hint::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 50vw;
+  height: 16px;
+  transform: translateY(-50%);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='16' viewBox='0 0 24 16' fill='none' stroke='%231b2a3a' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath d='M0 8 Q 6 2 12 8 T 24 8'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: left center;
+  background-size: 24px 16px;
+  pointer-events: none;
+  animation: scroll-hint-wave-move 1.2s linear infinite;
+}
+
+.scroll-hint::before {
+  right: calc(100% + 10px);
+  width: calc(50vw - 42px);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 33.333%, #000 75%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 33.333%, #000 75%, transparent 100%);
+}
+
+.scroll-hint::after {
+  left: calc(100% + 10px);
+  width: calc(50vw - 42px);
+  -webkit-mask-image: linear-gradient(to left, transparent 0%, #000 33.333%, #000 75%, transparent 100%);
+  mask-image: linear-gradient(to left, transparent 0%, #000 33.333%, #000 75%, transparent 100%);
+}
+
+@keyframes scroll-hint-wave-move {
+  from {
+    background-position-x: 0;
+  }
+
+  to {
+    background-position-x: 24px;
+  }
+}
+
+.scroll-hint-arrow {
+  display: block;
+  flex: 0 0 auto;
+  transform: translateY(var(--nudge, 0px));
+  will-change: transform;
+}
+
+.scroll-hint-icon {
+  display: block;
+  width: 28px;
+  height: 28px;
+  animation: scroll-hint-bounce 1.6s ease-in-out infinite;
+}
+
+@keyframes scroll-hint-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(5px);
+  }
 }
 
 .section-alt .hero {
@@ -784,6 +1039,160 @@ p,
   color: var(--ink);
 }
 
+/* Proyecto 1: vanish con más cadencia y suavizado, en vez de slide. */
+.section-intro .hero-slider .hero-slider-track {
+  display: block;
+  width: 100%;
+  animation: none;
+  transform: none;
+}
+
+.section-intro .hero-slider .hero-slider-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  animation-duration: 18s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.section-intro .hero-slider .hero-slider-image:nth-child(1) {
+  animation-name: hero-vanish-three-a;
+}
+
+.section-intro .hero-slider .hero-slider-image:nth-child(2) {
+  animation-name: hero-vanish-three-b;
+}
+
+.section-intro .hero-slider .hero-slider-image:nth-child(3) {
+  animation-name: hero-vanish-three-c;
+}
+
+.section-intro .hero-slider .hero-slider-image:nth-child(4) {
+  display: none;
+}
+
+@keyframes hero-vanish-three-a {
+  0%,
+  23.333% {
+    opacity: 1;
+  }
+
+  33.333%,
+  56.667% {
+    opacity: 0;
+  }
+
+  66.667%,
+  90% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes hero-vanish-three-b {
+  0%,
+  23.333% {
+    opacity: 0;
+  }
+
+  33.333%,
+  56.667% {
+    opacity: 1;
+  }
+
+  66.667%,
+  90% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes hero-vanish-three-c {
+  0%,
+  56.667% {
+    opacity: 0;
+  }
+
+  66.667%,
+  90% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Proyecto 2: prueba vanish en vez de slide, más lento y solo dos imágenes. */
+.section-alt .hero-slider .hero-slider-track {
+  display: block;
+  width: 100%;
+  animation: none;
+  transform: none;
+}
+
+.section-alt .hero-slider .hero-slider-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  animation-duration: 24s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.section-alt .hero-slider .hero-slider-image:nth-child(1) {
+  animation-name: hero-vanish-two-a;
+}
+
+.section-alt .hero-slider .hero-slider-image:nth-child(2) {
+  animation-name: hero-vanish-two-b;
+}
+
+.section-alt .hero-slider .hero-slider-image:nth-child(3) {
+  display: none;
+}
+
+@keyframes hero-vanish-two-a {
+  0%,
+  30% {
+    opacity: 1;
+  }
+
+  50%,
+  80% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes hero-vanish-two-b {
+  0%,
+  30% {
+    opacity: 0;
+  }
+
+  50%,
+  80% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
 /* Invertir izquierda/derecha: imagen a la izquierda, texto a la derecha (solo a dos columnas). */
 @media (min-width: 861px) {
   .section-alt .hero .hero-art {
@@ -792,6 +1201,18 @@ p,
 
   .section-alt .hero .hero-copy {
     order: 2;
+  }
+
+  /* Ambos marcos de imagen ocupan exactamente la misma columna/franja. */
+  .page-home.home-portfolio .section-intro .hero,
+  .page-home.home-portfolio .section-alt .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .page-home.home-portfolio .section-intro .hero-art,
+  .page-home.home-portfolio .section-alt .hero-art {
+    width: 100%;
+    justify-self: stretch;
   }
 }
 
@@ -981,7 +1402,7 @@ p,
 }
 
 /* =========================================================
-   Pie de página
+   Pie de pÃ¡gina
    ========================================================= */
 
 .site-footer {
@@ -997,6 +1418,10 @@ p,
   align-items: end;
 }
 
+.site-footer .footer-grid {
+  grid-template-columns: 1fr;
+}
+
 .footer-grid p {
   max-width: 46ch;
   margin-top: 10px;
@@ -1004,12 +1429,23 @@ p,
   font-size: 0.86rem;
 }
 
+.footer-copy {
+  justify-self: end;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
 .footer-links {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
   gap: 8px 20px;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
 }
 
 .footer-links a {
@@ -1037,7 +1473,7 @@ p,
 }
 
 /* =========================================================
-   Página de proyecto
+   PÃ¡gina de proyecto
    ========================================================= */
 
 .project-hero {
@@ -1324,7 +1760,7 @@ p,
 }
 
 /* =========================================================
-   Página de la app
+   PÃ¡gina de la app
    ========================================================= */
 
 .page-app {
@@ -1514,7 +1950,7 @@ p,
 }
 
 /* =========================================================
-   Página de investigación
+   PÃ¡gina de investigaciÃ³n
    ========================================================= */
 
 .page-research {
@@ -1575,7 +2011,7 @@ p,
   scrollbar-color: var(--line) transparent;
 }
 
-/* Plegado del índice lateral */
+/* Plegado del Ã­ndice lateral */
 
 .sidebar-head {
   display: flex;
@@ -2371,7 +2807,7 @@ th.num {
   border-left: 2px solid var(--coral);
 }
 
-/* Índices */
+/* Ãndices */
 
 .index-block {
   margin: 32px 0;
@@ -2428,7 +2864,7 @@ th.num {
   color: var(--teal);
 }
 
-/* Bibliografía */
+/* BibliografÃ­a */
 
 .bibliography {
   margin: 0;
@@ -2878,7 +3314,7 @@ th.num {
 }
 
 /* =========================================================
-   Impresión
+   ImpresiÃ³n
    ========================================================= */
 
 @media print {

@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
   <title>Alejandro Ruiz Mora · Portafolio</title>
   <meta name="description" content="Portafolio de Alejandro Ruiz Mora. Investigación sobre turismo, algoritmos y visibilidad digital en Sevilla.">
   <meta name="theme-color" content="#eef1f3">
@@ -18,20 +18,29 @@
 
   <header class="topbar">
     <a class="brand" href="index.html">
-      <span class="brand-mark" aria-hidden="true">AR</span>
+      <span class="brand-mark" aria-hidden="true">ARM</span>
       <span class="brand-text">
         <span>Alejandro Ruiz Mora</span>
         <span>Portafolio
       </span>
     </a>
 
+    <div class="topbar-social" aria-label="Enlaces profesionales">
+      <a class="topbar-social-link" href="https://orcid.org/0009-0007-2937-2819" target="_blank" rel="noopener noreferrer" aria-label="ORCID iD" title="ORCID iD">
+        <img src="assets/img/logoorcid.png" alt="" width="22" height="22">
+      </a>
+      <a class="topbar-social-link" href="https://www.linkedin.com/in/alejandro-ruiz-mora" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+        <img src="assets/img/linkedin-logo.png" alt="" width="22" height="22">
+      </a>
+    </div>
+
     <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="siteNav">
       <span></span><span></span><span></span>
     </button>
 
     <nav class="topnav" id="siteNav" aria-label="Navegación principal">
-     
-  
+
+
     </nav>
   </header>
 
@@ -46,7 +55,7 @@
           18 nodos de control y 11 indicadores para leer la ciudad que el algoritmo decide mostrar.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="proyectos/turismo-de-algoritmos/">
+          <a class="btn btn-primary" href="proyectos/turismo-de-algoritmos/index.html">
             Explorar el proyecto
             <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
               <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -63,9 +72,14 @@
 
       <div class="hero-art" data-reveal>
         <a class="hero-art-link" href="proyectos/turismo-de-algoritmos/app.html" aria-label="Abrir la app de Turismo de algoritmos">
-          <img src="assets/img/p38_x1491.png"
-               alt="Mapa de Sevilla que superpone la densidad física de recursos turísticos y su visibilidad algorítmica en Google Maps."
-               width="1300" height="854">
+          <span class="hero-slider" aria-hidden="true">
+            <span class="hero-slider-track">
+              <img class="hero-slider-image hero-slider-image-1" src="assets/img/1_1.jpg" alt="" width="1300" height="854">
+              <img class="hero-slider-image hero-slider-image-2" src="assets/img/1_2.jpg" alt="" width="1300" height="854">
+              <img class="hero-slider-image hero-slider-image-3" src="assets/img/1_3.jpg" alt="" width="1300" height="854">
+              <img class="hero-slider-image hero-slider-image-4" src="assets/img/1_1.jpg" alt="" width="1300" height="854">
+            </span>
+          </span>
         </a>
         <div class="hero-art-badge">
           <strong>Sevilla</strong>
@@ -73,6 +87,14 @@
         </div>
       </div>
     </section>
+
+    <button type="button" class="scroll-hint" aria-label="Ver el siguiente proyecto">
+      <span class="scroll-hint-arrow">
+        <svg class="scroll-hint-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M12 5v14M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+    </button>
   </main>
 
   <main id="main" class="section-alt">
@@ -96,14 +118,18 @@
           </a>
         </div>
 
-    
+
       </div>
 
       <div class="hero-art" data-reveal>
         <a class="hero-art-link" href="proyectos/observatorio-alojamientos/app.html" aria-label="Abrir la app de Observatorio alojamientos">
-          <img src="assets/img/turpreapp.png"
-               alt=""
-               width="882" height="732">
+          <span class="hero-slider" aria-hidden="true">
+            <span class="hero-slider-track">
+              <img class="hero-slider-image" src="assets/img/turpreapp.png" alt="" width="882" height="732">
+              <img class="hero-slider-image" src="assets/img/turpreapp2.png" alt="" width="882" height="732">
+              <img class="hero-slider-image" src="assets/img/turpreapp.png" alt="" width="882" height="732">
+            </span>
+          </span>
         </a>
         <div class="hero-art-badge">
           <strong>Málaga</strong>
@@ -116,19 +142,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div>
-          <a class="brand" href="index.html">
-            <span class="brand-mark" aria-hidden="true">AR</span>
-            <span class="brand-text">
-              <span>Alejandro Ruiz Mora</span>
-              <span>Portafolio</span>
-            </span>
-          </a>
-        </div>
-        <nav class="footer-links" aria-label="Enlaces del pie">
-
-          <a href="https://github.com/alrumor" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </nav>
+        <span class="footer-copy">&copy; 2026 Alejandro Ruiz Mora</span>
       </div>
     </div>
   </footer>

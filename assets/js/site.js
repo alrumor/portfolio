@@ -101,6 +101,117 @@
      Progreso de lectura y botón de volver arriba
      --------------------------------------------------------- */
 
+  /* ---------------------------------------------------------
+     Indicador de scroll hacia el siguiente proyecto
+     --------------------------------------------------------- */
+
+  /* Fondo ligado al scroll: sin animación automática, con transición suave. */
+  function initScrollDrivenBackground() {
+    const reduceMotion = window.matchMedia
+      ? window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      : false;
+
+    if (reduceMotion) return;
+
+    let ticking = false;
+
+    const update = () => {
+      const scrollTop = window.scrollY || root.scrollTop || 0;
+
+      // Movimiento ligado al scroll (no normalizado a la altura total): más recorrido; suave por transition.
+      const driftX = Math.min(scrollTop * 0.1, 96);
+      const driftY = -Math.min(scrollTop * 0.08, 72);
+      const driftRotate = Math.min(scrollTop * 0.005, 6);
+      const driftScale = 1 + Math.min(scrollTop * 0.0001, 0.1);
+
+      root.style.setProperty("--home-drift-x", driftX.toFixed(2) + "px");
+      root.style.setProperty("--home-drift-y", driftY.toFixed(2) + "px");
+      root.style.setProperty("--home-drift-rotate", driftRotate.toFixed(3) + "deg");
+      root.style.setProperty("--home-drift-scale", driftScale.toFixed(4));
+
+      ticking = false;
+    };
+
+    const requestUpdate = () => {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(update);
+    };
+
+    update();
+    window.addEventListener("scroll", requestUpdate, { passive: true });
+    window.addEventListener("resize", requestUpdate);
+  }
+
+  /* Bloquea el zoom del usuario; la escala base 110% queda fija. */
+  function initPreventZoom() {
+    window.addEventListener("wheel", (event) => {
+      if (event.ctrlKey) event.preventDefault();
+    }, { passive: false });
+
+    window.addEventListener("keydown", (event) => {
+      const key = event.key;
+      if (
+        (event.ctrlKey || event.metaKey) &&
+        (key === "+" || key === "-" || key === "=" || key === "_" || key === "0" || key === "Add" || key === "Subtract")
+      ) {
+        event.preventDefault();
+      }
+    }, { passive: false });
+
+    window.addEventListener("gesturestart", (event) => event.preventDefault(), { passive: false });
+    window.addEventListener("gesturechange", (event) => event.preventDefault(), { passive: false });
+    window.addEventListener("gestureend", (event) => event.preventDefault(), { passive: false });
+  }
+
+  function initScrollHint() {
+    const hint = doc.querySelector(".scroll-hint");
+    if (!hint) return;
+
+    const section = hint.closest(".section-intro");
+    const next = doc.querySelector(".section-alt");
+    const reduceMotion = window.matchMedia
+      ? window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      : false;
+
+    if (next) {
+      hint.addEventListener("click", () => {
+        next.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
+      });
+    }
+
+    let ticking = false;
+
+    const update = () => {
+      const scrollTop = window.scrollY || root.scrollTop || 0;
+      const viewport = window.innerHeight || root.clientHeight || 0;
+      const sectionTop = section ? section.offsetTop : 0;
+      const sectionHeight = section ? section.offsetHeight : viewport;
+
+      // Nudge del icono ligado al scroll.
+      const range = Math.max(sectionHeight - viewport * 0.5, 1);
+      const progress = Math.min(Math.max((scrollTop - sectionTop) / range, 0), 1);
+      hint.style.setProperty("--nudge", (reduceMotion ? 0 : progress * 6).toFixed(2) + "px");
+
+      // Se atenúa al llegar al siguiente proyecto.
+      const startFade = sectionTop + sectionHeight - 260;
+      const opacity = reduceMotion ? 1 : Math.min(Math.max((startFade - scrollTop) / 180, 0), 1);
+      hint.style.opacity = String(opacity);
+
+      ticking = false;
+    };
+
+    const requestUpdate = () => {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(update);
+    };
+
+    update();
+    window.addEventListener("scroll", requestUpdate, { passive: true });
+    window.addEventListener("resize", requestUpdate);
+  }
+
   function initReadingProgress() {
     const progress = doc.querySelector("#progressBar");
     const backToTop = doc.querySelector("#backToTop");
@@ -370,6 +481,9 @@
   onReady(() => {
     initTopbar();
     initReveal();
+    initScrollDrivenBackground();
+    initPreventZoom();
+    initScrollHint();
     initReadingProgress();
     initSidebarToggle();
     initToc();
