@@ -617,12 +617,95 @@ p,
   color: var(--ink-faint);
 }
 
+/* Fondos de la portada: retícula, curvas de nivel y unión entre apartados. */
+.section-intro,
+.section-alt {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.section-intro {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(ellipse 46% 42% at 88% 10%, rgba(31, 78, 121, 0.14), transparent 66%),
+    radial-gradient(ellipse 40% 46% at 4% 78%, rgba(156, 59, 46, 0.09), transparent 68%),
+    radial-gradient(rgba(27, 42, 58, 0.085) 1px, transparent 1.3px),
+    linear-gradient(180deg, #f3f6f7 0%, var(--paper) 48%, #e9eef1 100%);
+  background-size: auto, auto, 26px 26px, auto;
+}
+
+.section-intro::before,
+.section-alt::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.section-intro::before {
+  background-image:
+    repeating-radial-gradient(ellipse 118% 98% at 86% 14%, transparent 0 58px, rgba(31, 78, 121, 0.07) 58px 59px),
+    linear-gradient(to right, rgba(27, 42, 58, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(27, 42, 58, 0.06) 1px, transparent 1px);
+  background-size: auto, 92px 92px, 92px 92px;
+  -webkit-mask-image: radial-gradient(ellipse 58% 74% at 80% 32%, #000 4%, transparent 76%);
+  mask-image: radial-gradient(ellipse 58% 74% at 80% 32%, #000 4%, transparent 76%);
+}
+
+.section-intro::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 0;
+  height: clamp(140px, 16vw, 190px);
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(233, 238, 241, 0) 0%,
+    rgba(233, 238, 241, 0.92) 20%,
+    #d7e0e6 42%,
+    #a4b6c2 62%,
+    #5a7184 82%,
+    #2a3d4f 94%,
+    var(--navy) 100%
+  );
+}
+
+.section-intro .hero {
+  z-index: 1;
+  padding-bottom: clamp(200px, 18vw, 250px);
+}
+
 /* Apartado con fondo diferente (mantiene tipografía y estilo de letra).
    Azul oscuro propio del portafolio (--navy), mismo patrón que .research-hero/.option-app:
    solo se aclara el color de texto para conservar el contraste; no cambia tipografía. */
 .section-alt {
-  background: var(--navy);
+  background-color: var(--navy);
+  background-image:
+    radial-gradient(ellipse 46% 52% at 9% 34%, rgba(156, 59, 46, 0.2), transparent 68%),
+    radial-gradient(ellipse 54% 58% at 93% 76%, rgba(31, 78, 121, 0.38), transparent 72%),
+    radial-gradient(rgba(255, 255, 255, 0.085) 1px, transparent 1.3px),
+    linear-gradient(168deg, var(--navy) 0%, #172432 52%, var(--navy-deep) 100%);
+  background-size: auto, auto, 26px 26px, auto;
   color: var(--white);
+}
+
+.section-alt::before {
+  background-image:
+    repeating-radial-gradient(ellipse 108% 92% at 15% 28%, transparent 0 64px, rgba(255, 255, 255, 0.06) 64px 65px),
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: auto, 84px 84px, 84px 84px;
+  -webkit-mask-image: radial-gradient(ellipse 60% 72% at 20% 36%, #000 6%, transparent 76%);
+  mask-image: radial-gradient(ellipse 60% 72% at 20% 36%, #000 6%, transparent 76%);
+}
+
+.section-alt .hero {
+  z-index: 1;
 }
 
 .section-alt h1,
@@ -2501,6 +2584,16 @@ th.num {
     min-height: auto;
     padding-top: 48px;
     gap: 52px;
+  }
+
+  .section-intro::before {
+    -webkit-mask-image: radial-gradient(ellipse 86% 44% at 50% 68%, #000 4%, transparent 78%);
+    mask-image: radial-gradient(ellipse 86% 44% at 50% 68%, #000 4%, transparent 78%);
+  }
+
+  .section-alt::before {
+    -webkit-mask-image: radial-gradient(ellipse 92% 46% at 50% 62%, #000 4%, transparent 80%);
+    mask-image: radial-gradient(ellipse 92% 46% at 50% 62%, #000 4%, transparent 80%);
   }
 
   .hero-copy {
