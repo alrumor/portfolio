@@ -688,9 +688,9 @@ p,
     #adc2cb 63%,
     #92acb7 73%,
     #73909e 82%,
-    #527181 89%,
-    #355160 95%,
-    var(--navy) 100%
+    #5f7e8e 88%,
+    #4d6b7b 94%,
+    #3d5969 100%
   );
 }
 
@@ -700,15 +700,15 @@ p,
 }
 
 /* Apartado con fondo diferente (mantiene tipografía y estilo de letra).
-   Azul oscuro propio del portafolio (--navy), mismo patrón que .research-hero/.option-app:
+   Azul del portafolio (--navy) que continúa el degradado del bloque anterior:
    solo se aclara el color de texto para conservar el contraste; no cambia tipografía. */
 .section-alt {
-  background-color: var(--navy);
+  background-color: #3d5969;
   background-image:
-    radial-gradient(ellipse 46% 52% at 9% 34%, rgba(156, 59, 46, 0.2), transparent 68%),
-    radial-gradient(ellipse 54% 58% at 93% 76%, rgba(31, 78, 121, 0.38), transparent 72%),
+    radial-gradient(ellipse 46% 52% at 9% 40%, rgba(156, 59, 46, 0.18), transparent 68%),
+    radial-gradient(ellipse 54% 58% at 93% 78%, rgba(31, 78, 121, 0.35), transparent 72%),
     radial-gradient(rgba(255, 255, 255, 0.085) 1px, transparent 1.3px),
-    linear-gradient(168deg, var(--navy) 0%, #172432 52%, var(--navy-deep) 100%);
+    linear-gradient(180deg, #3d5969 0%, #334d5d 9%, #2a4353 22%, #243b4a 38%, #1f3342 56%, #1b2a3a 76%, #172432 100%);
   background-size: auto, auto, 26px 26px, auto;
   color: var(--white);
 }
@@ -731,13 +731,13 @@ p,
   right: 0;
   left: 0;
   z-index: 0;
-  height: clamp(140px, 18vh, 200px);
+  height: clamp(120px, 16vh, 180px);
   pointer-events: none;
   background: linear-gradient(
     180deg,
-    var(--navy) 0%,
-    rgba(27, 42, 58, 0.86) 38%,
-    rgba(27, 42, 58, 0) 100%
+    #3d5969 0%,
+    rgba(61, 89, 105, 0.8) 30%,
+    rgba(61, 89, 105, 0) 100%
   );
 }
 
