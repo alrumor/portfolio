@@ -625,14 +625,26 @@ p,
   overflow: hidden;
 }
 
+/* La cabecera se apoya sobre el mismo fondo del primer apartado. */
+.page-home.home-portfolio .topbar:not(.is-scrolled) {
+  border-bottom-color: transparent;
+  background-color: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
 .section-intro {
+  margin-top: calc(-1 * var(--topbar-height));
+  padding-top: var(--topbar-height);
   background-color: var(--paper);
   background-image:
-    radial-gradient(ellipse 46% 42% at 88% 10%, rgba(31, 78, 121, 0.14), transparent 66%),
-    radial-gradient(ellipse 40% 46% at 4% 78%, rgba(156, 59, 46, 0.09), transparent 68%),
-    radial-gradient(rgba(27, 42, 58, 0.085) 1px, transparent 1.3px),
-    linear-gradient(180deg, #f3f6f7 0%, var(--paper) 48%, #e9eef1 100%);
-  background-size: auto, auto, 26px 26px, auto;
+    radial-gradient(ellipse 56% 46% at 91% 4%, rgba(31, 78, 121, 0.18), transparent 64%),
+    radial-gradient(ellipse 52% 46% at 0% 4%, rgba(31, 78, 121, 0.11), transparent 66%),
+    radial-gradient(ellipse 42% 46% at 4% 76%, rgba(156, 59, 46, 0.1), transparent 68%),
+    radial-gradient(ellipse 44% 34% at 62% 2%, rgba(255, 255, 255, 0.72), transparent 70%),
+    radial-gradient(rgba(27, 42, 58, 0.08) 1px, transparent 1.3px),
+    linear-gradient(180deg, #e6edf0 0%, #edf1f3 26%, var(--paper) 52%, #e9eef1 100%);
+  background-size: auto, auto, auto, auto, 26px 26px, auto;
 }
 
 .section-intro::before,
@@ -646,12 +658,14 @@ p,
 
 .section-intro::before {
   background-image:
-    repeating-radial-gradient(ellipse 118% 98% at 86% 14%, transparent 0 58px, rgba(31, 78, 121, 0.07) 58px 59px),
-    linear-gradient(to right, rgba(27, 42, 58, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(27, 42, 58, 0.06) 1px, transparent 1px);
-  background-size: auto, 92px 92px, 92px 92px;
-  -webkit-mask-image: radial-gradient(ellipse 58% 74% at 80% 32%, #000 4%, transparent 76%);
-  mask-image: radial-gradient(ellipse 58% 74% at 80% 32%, #000 4%, transparent 76%);
+    repeating-radial-gradient(ellipse 94% 72% at 89% 5%, transparent 0 46px, rgba(31, 78, 121, 0.075) 46px 47px),
+    repeating-radial-gradient(ellipse 82% 64% at 0% 0%, transparent 0 52px, rgba(31, 78, 121, 0.055) 52px 53px),
+    linear-gradient(118deg, rgba(31, 78, 121, 0.055) 0%, transparent 40%),
+    linear-gradient(to right, rgba(27, 42, 58, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(27, 42, 58, 0.055) 1px, transparent 1px);
+  background-size: auto, auto, auto, 88px 88px, 88px 88px;
+  -webkit-mask-image: radial-gradient(ellipse 80% 74% at 50% 16%, #000 0%, rgba(0, 0, 0, 0.92) 42%, transparent 82%);
+  mask-image: radial-gradient(ellipse 80% 74% at 50% 16%, #000 0%, rgba(0, 0, 0, 0.92) 42%, transparent 82%);
 }
 
 .section-intro::after {
@@ -661,23 +675,28 @@ p,
   bottom: 0;
   left: 0;
   z-index: 0;
-  height: clamp(140px, 16vw, 190px);
+  height: clamp(420px, 58vh, 560px);
   pointer-events: none;
   background: linear-gradient(
     180deg,
     rgba(233, 238, 241, 0) 0%,
-    rgba(233, 238, 241, 0.92) 20%,
-    #d7e0e6 42%,
-    #a4b6c2 62%,
-    #5a7184 82%,
-    #2a3d4f 94%,
+    rgba(233, 238, 241, 0.35) 8%,
+    rgba(233, 238, 241, 0.72) 17%,
+    rgba(226, 234, 238, 0.96) 28%,
+    #d7e1e6 40%,
+    #c4d3da 52%,
+    #adc2cb 63%,
+    #92acb7 73%,
+    #73909e 82%,
+    #527181 89%,
+    #355160 95%,
     var(--navy) 100%
   );
 }
 
 .section-intro .hero {
   z-index: 1;
-  padding-bottom: clamp(200px, 18vw, 250px);
+  padding-bottom: clamp(340px, 44vh, 430px);
 }
 
 /* Apartado con fondo diferente (mantiene tipografía y estilo de letra).
@@ -702,6 +721,24 @@ p,
   background-size: auto, 84px 84px, 84px 84px;
   -webkit-mask-image: radial-gradient(ellipse 60% 72% at 20% 36%, #000 6%, transparent 76%);
   mask-image: radial-gradient(ellipse 60% 72% at 20% 36%, #000 6%, transparent 76%);
+}
+
+/* Entrada del segundo fondo: arranca en el mismo tono con el que termina la unión. */
+.section-alt::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 0;
+  height: clamp(140px, 18vh, 200px);
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    var(--navy) 0%,
+    rgba(27, 42, 58, 0.86) 38%,
+    rgba(27, 42, 58, 0) 100%
+  );
 }
 
 .section-alt .hero {
@@ -2587,8 +2624,8 @@ th.num {
   }
 
   .section-intro::before {
-    -webkit-mask-image: radial-gradient(ellipse 86% 44% at 50% 68%, #000 4%, transparent 78%);
-    mask-image: radial-gradient(ellipse 86% 44% at 50% 68%, #000 4%, transparent 78%);
+    -webkit-mask-image: radial-gradient(ellipse 96% 50% at 50% 16%, #000 0%, rgba(0, 0, 0, 0.9) 44%, transparent 80%);
+    mask-image: radial-gradient(ellipse 96% 50% at 50% 16%, #000 0%, rgba(0, 0, 0, 0.9) 44%, transparent 80%);
   }
 
   .section-alt::before {
